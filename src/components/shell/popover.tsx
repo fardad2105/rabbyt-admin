@@ -42,7 +42,7 @@ export function Popover({
       {open ? (
         <div
           className={cn(
-            "absolute top-[calc(100%+8px)] z-50 animate-fade-in rounded-xl border border-line bg-surface p-2 shadow-pop",
+            "absolute top-[calc(100%+8px)] z-50 animate-fade-in rounded-3xl bg-surface p-2 shadow-pop",
             align === "right" ? "right-0" : "left-0",
             panelClassName,
           )}

@@ -41,38 +41,38 @@ export default async function CampaignsPage({ searchParams }: { searchParams: Se
     <>
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <h1 className="text-[32px] font-semibold leading-tight tracking-[-1px] text-ink">
+          <h1 className="text-[34px] font-bold leading-tight text-ink sm:text-[42px]">
             {hub.partner ? "Campaign reports" : "Campaigns"}
           </h1>
-          <p className="mt-2 text-[15px] text-ink-2">
+          <p className="mt-2 text-[15px] font-semibold text-muted">
             {hub.partner
               ? "Current results for the campaigns and brands shared with you."
               : "Plan the experience, prepare the rewards, and keep the next step in view."}
           </p>
         </div>
         {hub.create ? (
-          <ButtonLink href="/campaigns/new" className="min-h-[44px] px-5">
+          <ButtonLink href="/campaigns/new" className="min-h-[50px] px-6">
             <Plus aria-hidden />
             {hub.create.label}
           </ButtonLink>
         ) : null}
       </div>
 
-      <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-2 text-[15px] text-ink-2">
+      <div className="mt-8 flex flex-wrap items-center gap-3 text-sm font-semibold text-ink-2">
         {hub.summary.map((item) => (
-          <span key={item.label}>
-            <strong className="mr-1.5 text-lg font-semibold text-ink tabular">{item.value}</strong>
+          <span key={item.label} className="rounded-full bg-surface px-4 py-2 shadow-card">
+            <strong className="mr-1.5 text-base font-extrabold text-primary tabular">{item.value}</strong>
             {item.label}
           </span>
         ))}
-        <Link href="/settings/access" className="ml-auto inline-flex items-center gap-2 text-ink-2 hover:text-ink">
-          <House className="size-4" aria-hidden />
+        <Link href="/settings/access" className="ml-auto inline-flex items-center gap-2 font-bold text-ink-2 hover:text-primary">
+          <House className="size-4 text-primary" aria-hidden />
           Your access
         </Link>
       </div>
 
-      <div className="mt-8 flex items-end justify-between gap-4 border-b border-line">
-        <nav aria-label="Campaign status" className="-mb-px flex gap-6 overflow-x-auto [scrollbar-width:none]">
+      <div className="mt-8 flex items-center justify-between gap-4">
+        <nav aria-label="Campaign status" className="flex gap-1 overflow-x-auto rounded-full bg-surface p-1.5 shadow-card [scrollbar-width:none]">
           {hub.tabs.map((tab) => {
             const active = status === tab.id;
             return (
@@ -81,13 +81,18 @@ export default async function CampaignsPage({ searchParams }: { searchParams: Se
                 href={hubHref({ status: tab.id, q, layout })}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "flex shrink-0 items-center gap-2 border-b-2 pb-3 text-[15px] whitespace-nowrap",
-                  active ? "border-accent font-semibold text-ink" : "border-transparent text-ink-2 hover:text-ink",
+                  "flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-bold whitespace-nowrap transition-colors",
+                  active ? "bg-primary text-white shadow-primary" : "text-ink-2 hover:bg-lilac hover:text-primary",
                 )}
               >
                 {tab.id === "Deleted" ? <Trash2 className="size-4" aria-hidden /> : null}
                 {tab.label}
-                <span className="rounded-md border border-line bg-surface-2 px-1.5 text-xs text-muted tabular">
+                <span
+                  className={cn(
+                    "rounded-full px-2 text-xs tabular",
+                    active ? "bg-white/25 text-white" : "bg-lilac text-primary",
+                  )}
+                >
                   {tab.count}
                 </span>
               </Link>
@@ -95,7 +100,7 @@ export default async function CampaignsPage({ searchParams }: { searchParams: Se
           })}
         </nav>
         {status !== "Deleted" ? (
-          <div aria-label="Campaign layout" className="mb-2 flex shrink-0 rounded-lg border border-line bg-surface p-1">
+          <div aria-label="Campaign layout" className="flex shrink-0 rounded-full bg-surface p-1.5 shadow-card">
             {(
               [
                 { id: "grid", label: "Card layout", Icon: LayoutGrid },
@@ -107,7 +112,7 @@ export default async function CampaignsPage({ searchParams }: { searchParams: Se
                 href={hubHref({ status, q, layout: id })}
                 aria-label={label}
                 aria-current={layout === id ? "page" : undefined}
-                className={cn("rounded-md p-1.5", layout === id ? "bg-lilac text-accent" : "text-muted hover:text-ink")}
+                className={cn("rounded-full p-2", layout === id ? "bg-primary text-white" : "text-muted hover:text-primary")}
               >
                 <Icon className="size-4" aria-hidden />
               </Link>
@@ -116,7 +121,7 @@ export default async function CampaignsPage({ searchParams }: { searchParams: Se
         ) : null}
       </div>
 
-      <div className="mt-6">
+      <div className="mt-8">
         {status === "Deleted" ? (
           <TrashList rows={hub.trash ?? []} />
         ) : (
@@ -144,7 +149,7 @@ export default async function CampaignsPage({ searchParams }: { searchParams: Se
                   action={hub.create && !q ? <ButtonLink href="/campaigns/new">Create campaign</ButtonLink> : undefined}
                 />
               ) : layout === "grid" ? (
-                <div className="grid grid-cols-1 gap-6 md:grid-cols-2 2xl:grid-cols-3">
+                <div className="grid grid-cols-1 gap-7 md:grid-cols-2 min-[1760px]:grid-cols-3">
                   {hub.cards.map((card) => (
                     <CampaignCard key={card.id} card={card} />
                   ))}
@@ -157,8 +162,8 @@ export default async function CampaignsPage({ searchParams }: { searchParams: Se
         )}
       </div>
 
-      <div className="mt-10 flex items-start gap-3 rounded-[14px] border border-line bg-surface-2 px-5 py-4 text-sm text-ink-2">
-        <Layers className="mt-0.5 size-4 shrink-0 text-muted" aria-hidden />
+      <div className="mt-10 flex items-start gap-3 rounded-card bg-surface/70 px-6 py-5 text-sm font-semibold text-ink-2">
+        <Layers className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden />
         <p>{hub.bottomNote}</p>
       </div>
     </>

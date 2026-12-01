@@ -6,15 +6,15 @@ type Variant = "primary" | "quiet" | "link" | "danger";
 type Size = "sm" | "md";
 
 const variants: Record<Variant, string> = {
-  primary: "border border-primary bg-primary text-white hover:bg-primary-hover hover:shadow-[0_3px_9px_#36213e12]",
-  quiet: "border border-line-strong bg-surface text-ink-2 hover:border-[#bca9c9] hover:bg-lilac-2",
+  primary: "bg-primary text-white shadow-primary hover:bg-primary-hover",
+  quiet: "border border-line-strong bg-surface text-primary hover:border-primary hover:bg-lilac",
   link: "px-0 text-link hover:underline underline-offset-4",
-  danger: "border border-red-ink bg-red-ink text-white hover:bg-[#8a2a3b]",
+  danger: "bg-coral text-white shadow-[0_12px_24px_-10px_rgb(240_80_110/0.7)] hover:bg-red-ink",
 };
 
 const sizes: Record<Size, string> = {
-  sm: "min-h-[34px] px-3 text-[13px]",
-  md: "min-h-[42px] px-4 text-sm",
+  sm: "min-h-[34px] px-4 text-[13px]",
+  md: "min-h-[44px] px-5 text-sm",
 };
 
 export function buttonStyles({
@@ -23,7 +23,7 @@ export function buttonStyles({
   className,
 }: { variant?: Variant; size?: Size; className?: string } = {}) {
   return cn(
-    "inline-flex shrink-0 items-center justify-center gap-2 rounded-lg font-semibold whitespace-nowrap no-underline transition-[background,box-shadow,border-color] disabled:cursor-not-allowed disabled:opacity-60 [&_svg]:size-4 [&_svg]:shrink-0",
+    "inline-flex shrink-0 items-center justify-center gap-2 rounded-full font-bold whitespace-nowrap no-underline transition-[background,box-shadow,border-color] disabled:cursor-not-allowed disabled:opacity-60 [&_svg]:size-4 [&_svg]:shrink-0",
     variants[variant],
     variant !== "link" && sizes[size],
     className,

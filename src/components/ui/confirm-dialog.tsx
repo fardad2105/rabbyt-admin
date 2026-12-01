@@ -40,16 +40,16 @@ export function ConfirmDialog({
       ref={ref}
       onClose={onClose}
       aria-labelledby="confirm-title"
-      className="m-auto w-[min(520px,calc(100vw-32px))] rounded-2xl border border-line bg-surface p-0 text-ink shadow-pop backdrop:bg-plum/45"
+      className="m-auto w-[min(520px,calc(100vw-32px))] rounded-card bg-surface p-0 text-ink shadow-pop backdrop:bg-plum/40 backdrop:backdrop-blur-[2px]"
     >
-      <div className="p-6">
+      <div className="p-7">
         <div className="flex items-center justify-between">
-          <span className="text-[11px] font-semibold tracking-[1.4px] text-muted">{eyebrow}</span>
+          <span className="text-[11px] font-bold tracking-[1.4px] text-primary">{eyebrow}</span>
           <button type="button" onClick={onClose} className="text-sm font-semibold text-link hover:underline">
             Close
           </button>
         </div>
-        <h2 id="confirm-title" className="mt-3 text-xl font-semibold tracking-[-0.3px]">
+        <h2 id="confirm-title" className="mt-3 font-display text-2xl font-semibold">
           {title}
         </h2>
         <div className="mt-3 text-sm text-ink-2">{children}</div>

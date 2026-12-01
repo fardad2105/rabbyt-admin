@@ -19,11 +19,11 @@ function WorkspaceSwitcher({ shell }: { shell: ShellVM }) {
       label={`Switch workspace. Current workspace: ${shell.workspace.name}`}
       panelClassName="w-72"
       trigger={
-        <span className="flex cursor-pointer flex-col rounded-lg px-2 py-1 text-left hover:bg-lilac-2">
-          <span className="text-xs text-muted">Workspace</span>
-          <span className="flex items-center gap-2 text-[15px] font-semibold text-ink">
+        <span className="flex cursor-pointer flex-col rounded-2xl px-3 py-1.5 text-left hover:bg-surface/70">
+          <span className="text-xs font-semibold text-muted">Workspace</span>
+          <span className="flex items-center gap-2 font-display text-lg font-bold text-ink">
             {shell.workspace.name}
-            <ChevronDown className="size-4" aria-hidden />
+            <ChevronDown className="size-4 text-primary" aria-hidden />
           </span>
         </span>
       }
@@ -43,9 +43,9 @@ function WorkspaceSwitcher({ shell }: { shell: ShellVM }) {
                     close();
                     if (!current) run(() => switchWorkspace(w.id));
                   }}
-                  className="flex w-full items-center gap-3 rounded-lg px-2.5 py-2 text-left text-sm hover:bg-lilac-2"
+                  className="flex w-full items-center gap-3 rounded-xl px-2.5 py-2 text-left text-sm hover:bg-lilac"
                 >
-                  <span className="flex size-7 items-center justify-center rounded-md bg-lilac text-[11px] font-semibold text-accent">
+                  <span className="flex size-8 items-center justify-center rounded-xl bg-primary text-[11px] font-bold text-white">
                     {initials(w.name)}
                   </span>
                   <span className="flex-1 font-medium text-ink">{w.name}</span>
@@ -62,7 +62,7 @@ function WorkspaceSwitcher({ shell }: { shell: ShellVM }) {
                   close();
                   toast({ ok: false, message: "Creating workspaces is ported with Workspace settings." });
                 }}
-                className="flex w-full items-center gap-2 rounded-lg px-2.5 py-2 text-sm font-semibold text-link hover:bg-lilac-2"
+                className="flex w-full items-center gap-2 rounded-xl px-2.5 py-2 text-sm font-bold text-primary hover:bg-lilac"
               >
                 <Plus className="size-4" aria-hidden />
                 Create workspace
@@ -83,7 +83,7 @@ function PreviewInfo({ shell }: { shell: ShellVM }) {
       label="About this preview"
       panelClassName="w-80 p-4"
       trigger={
-        <span className="cursor-pointer rounded-full border border-line-strong px-2.5 py-1 text-xs font-semibold text-ink-2 hover:bg-lilac-2">
+        <span className="cursor-pointer rounded-full bg-sun px-3 py-1 text-xs font-bold text-ink hover:brightness-95">
           Preview
         </span>
       }
@@ -117,10 +117,10 @@ function PreviewInfo({ shell }: { shell: ShellVM }) {
 export function Topbar({ shell }: { shell: ShellVM }) {
   const { open, setOpen } = useMenu();
   return (
-    <header className="flex min-h-[70px] items-center gap-3 border-b border-line bg-surface px-4 pt-[env(safe-area-inset-top)] sm:px-8">
+    <header className="flex min-h-[84px] items-center gap-3 px-4 pt-[env(safe-area-inset-top)] sm:px-8 lg:px-12">
       <button
         type="button"
-        className="inline-flex items-center gap-2 rounded-lg border border-line-strong px-3 py-2 text-sm font-semibold text-ink-2 lg:hidden"
+        className="inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 text-sm font-bold text-primary shadow-card lg:hidden"
         onClick={() => setOpen(!open)}
         aria-expanded={open}
         aria-controls="workspace-nav"
@@ -133,9 +133,9 @@ export function Topbar({ shell }: { shell: ShellVM }) {
         {shell.canViewWorkspace ? (
           <Link
             href="/settings/access"
-            className="hidden items-center gap-2 text-sm text-ink-2 hover:text-ink sm:inline-flex"
+            className="hidden items-center gap-2 rounded-full bg-surface px-4 py-2 text-sm font-semibold text-ink-2 shadow-card hover:text-primary sm:inline-flex"
           >
-            <House className="size-4" aria-hidden />
+            <House className="size-4 text-primary" aria-hidden />
             Your access
           </Link>
         ) : null}
@@ -150,18 +150,21 @@ export function AccessPreviewBar({ shell }: { shell: ShellVM }) {
   return (
     <div
       className={cn(
-        "flex flex-wrap items-center justify-between gap-2 border-b border-line bg-[#ece8ef] px-4 py-2.5 text-sm sm:px-8",
+        "mx-4 flex flex-wrap items-center justify-between gap-2 rounded-3xl bg-surface py-2 pl-5 pr-2 text-sm shadow-card sm:mx-8 sm:rounded-full lg:mx-12",
         pending && "opacity-70",
       )}
     >
-      <span className="font-semibold text-ink-2">Access preview</span>
+      <span className="flex items-center gap-2 font-bold text-ink">
+        <span className="size-2 rounded-full bg-teal" aria-hidden />
+        Access preview
+      </span>
       <label className="relative">
         <span className="sr-only">Preview member</span>
         <select
           value={shell.user.id}
           disabled={pending}
           onChange={(e) => run(() => switchPreviewUser(e.target.value))}
-          className="max-w-[78vw] appearance-none bg-transparent py-1 pl-2 pr-8 text-right font-semibold text-ink focus:outline-none sm:max-w-none"
+          className="max-w-[70vw] cursor-pointer appearance-none rounded-full bg-surface-2 py-2 pl-4 pr-9 text-right font-semibold text-ink focus:outline-none focus:ring-4 focus:ring-lilac sm:max-w-none"
         >
           {shell.previewUsers.map((u) => (
             <option key={u.id} value={u.id}>
@@ -169,7 +172,7 @@ export function AccessPreviewBar({ shell }: { shell: ShellVM }) {
             </option>
           ))}
         </select>
-        <ChevronDown className="pointer-events-none absolute right-1 top-1/2 size-4 -translate-y-1/2 text-muted" aria-hidden />
+        <ChevronDown className="pointer-events-none absolute right-3 top-1/2 size-4 -translate-y-1/2 text-primary" aria-hidden />
       </label>
     </div>
   );

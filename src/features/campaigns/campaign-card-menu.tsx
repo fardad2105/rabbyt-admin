@@ -32,7 +32,7 @@ export function DeleteCampaignButton({
         onConfirm={() => run(() => moveCampaignToTrash(campaignId), () => setOpen(false))}
       >
         <p className="font-semibold text-ink">{title}</p>
-        <div className="mt-3 rounded-xl bg-lilac-2 p-4">
+        <div className="mt-3 rounded-2xl bg-lilac p-4">
           <p className="font-semibold text-ink">You can restore it later.</p>
           <p className="mt-1">
             The campaign leaves active navigation. Its stock, activity, access and drafts are retained in Trash.
@@ -54,7 +54,7 @@ export function CampaignCardMenu({ campaignId, title }: { campaignId: string; ti
           label={`Actions for ${title}`}
           panelClassName="w-48 p-1.5"
           trigger={
-            <span className="flex size-8 cursor-pointer items-center justify-center rounded-md text-lg leading-none text-muted hover:bg-lilac-2">
+            <span className="flex size-8 cursor-pointer items-center justify-center rounded-full text-lg leading-none text-muted hover:bg-lilac hover:text-primary">
               •••
             </span>
           }
@@ -66,7 +66,7 @@ export function CampaignCardMenu({ campaignId, title }: { campaignId: string; ti
                 close();
                 openDialog();
               }}
-              className="w-full rounded-lg px-3 py-2 text-left text-sm font-medium text-red-ink hover:bg-red-bg"
+              className="w-full rounded-xl px-3 py-2 text-left text-sm font-bold text-red-ink hover:bg-red-bg"
             >
               Delete campaign
             </button>

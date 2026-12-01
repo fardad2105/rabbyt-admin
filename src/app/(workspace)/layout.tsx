@@ -21,13 +21,13 @@ export default async function WorkspaceLayout({ children }: { children: ReactNod
         <Suspense>
           <Sidebar shell={shell} />
         </Suspense>
-        <div className="min-h-dvh lg:pl-[248px]" style={{ ["--client-accent" as string]: shell.workspace.accent }}>
+        <div className="min-h-dvh bg-canvas lg:pl-[248px]" style={{ ["--client-accent" as string]: shell.workspace.accent }}>
           <Topbar shell={shell} />
           <AccessPreviewBar shell={shell} />
-          <main id="main" tabIndex={-1} className="mx-auto w-full max-w-[1560px] px-4 py-8 outline-none sm:px-8 lg:px-12 lg:py-10">
+          <main id="main" tabIndex={-1} className="mx-auto w-full max-w-[1560px] px-4 pb-10 pt-8 outline-none sm:px-8 lg:px-12">
             {children}
           </main>
-          <footer className="px-4 pb-8 text-xs text-muted sm:px-8 lg:px-12">
+          <footer className="px-4 pb-8 text-xs font-semibold text-muted sm:px-8 lg:px-12">
             {shell.workspace.name} · Campaign operations
           </footer>
         </div>

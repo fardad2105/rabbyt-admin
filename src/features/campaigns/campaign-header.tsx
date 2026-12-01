@@ -11,8 +11,8 @@ import { SectionSwitcher } from "./section-switcher";
 export function CampaignHeader({ header, section }: { header: CampaignHeaderVM; section: CampaignSectionKey }) {
   return (
     <>
-      <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-muted">
-        <Link href="/" className="text-link hover:underline">
+      <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm font-semibold text-muted">
+        <Link href="/" className="text-primary hover:underline">
           Campaigns
         </Link>
         <span aria-hidden>/</span>
@@ -21,12 +21,12 @@ export function CampaignHeader({ header, section }: { header: CampaignHeaderVM; 
 
       <div className="mt-5 flex flex-wrap items-start justify-between gap-5">
         <div className="min-w-0 max-w-3xl">
-          <div className="flex flex-wrap items-center gap-3 text-sm text-muted">
+          <div className="flex flex-wrap items-center gap-3 text-sm font-semibold text-muted">
             <Badge tone={header.badge.tone}>{header.badge.label}</Badge>
             <span>{header.marketLine}</span>
           </div>
-          <h1 className="mt-3 text-[32px] font-semibold leading-tight tracking-[-1px] text-ink">{header.title}</h1>
-          <p className="mt-2 text-[15px] text-ink-2">{header.objective}</p>
+          <h1 className="mt-3 text-[34px] font-bold leading-tight text-ink sm:text-[42px]">{header.title}</h1>
+          <p className="mt-2 text-[15px] font-semibold text-muted">{header.objective}</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           {header.editAction ? (
@@ -43,19 +43,19 @@ export function CampaignHeader({ header, section }: { header: CampaignHeaderVM; 
         </div>
       </div>
 
-      <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-2">
-        <span className="inline-flex items-center gap-2">
-          <Layers className="size-4 text-muted" aria-hidden />
-          {header.gameLine.name} <b className="font-semibold">v{header.gameLine.version}</b>
+      <div className="mt-5 flex flex-wrap gap-3 text-sm font-semibold text-ink-2">
+        <span className="inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 shadow-card">
+          <Layers className="size-4 text-primary" aria-hidden />
+          {header.gameLine.name} <b className="font-extrabold text-primary">v{header.gameLine.version}</b>
         </span>
-        <span className="inline-flex items-center gap-2">
-          <House className="size-4 text-muted" aria-hidden />
+        <span className="inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 shadow-card">
+          <House className="size-4 text-primary" aria-hidden />
           {header.accessLabel}
         </span>
       </div>
 
       {header.archived ? (
-        <div className="mt-5 rounded-xl border border-line bg-lilac-2 px-4 py-3 text-sm text-ink-2">
+        <div className="mt-5 rounded-2xl bg-sun/80 px-5 py-3 text-sm font-semibold text-ink">
           This campaign is archived. Its setup, access and recorded activity are retained.
         </div>
       ) : null}

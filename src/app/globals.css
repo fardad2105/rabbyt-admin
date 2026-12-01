@@ -1,43 +1,57 @@
 @import "tailwindcss";
 
 /*
- * Design tokens, taken from the prototype's style.css so the rebuild keeps
- * Rabbyt Hole's identity: plum chrome, lilac accents, warm off-white surfaces.
+ * Design tokens: soft periwinkle identity.
+ * Lavender-blue gradient backdrop, white rounded surfaces with blue-tinted
+ * shadows, periwinkle as the action colour, sunshine yellow for highlights,
+ * pink and teal reserved for data and status. Serif display headings.
  */
 @theme {
-  --font-sans: "Inter Variable", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Nunito Sans Variable", "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Lora Variable", Lora, Georgia, serif;
 
-  --color-canvas: #f5f4f6;
-  --color-surface: #fffefd;
-  --color-surface-2: #faf8fb;
-  --color-line: #e5e0e8;
-  --color-line-strong: #d9cfdf;
-  --color-ink: #302b36;
-  --color-ink-2: #514358;
-  --color-muted: #706878;
-  --color-link: #67497c;
+  /* Surfaces */
+  --color-canvas: #e7ecfb;
+  --color-surface: #ffffff;
+  --color-surface-2: #f4f6fe;
+  --color-line: #e3e7f8;
+  --color-line-strong: #cfd5f3;
 
-  --color-plum: #302139;
-  --color-primary: #493153;
-  --color-primary-hover: #5d4069;
-  --color-accent: #775b88;
-  --color-lilac: #eee7f3;
-  --color-lilac-2: #f4eef7;
+  /* Text */
+  --color-ink: #262b4d;
+  --color-ink-2: #4b5179;
+  --color-muted: #9198be;
+  --color-link: #6a72e6;
 
-  --color-sidebar: #291e31;
-  --color-sidebar-ink: #e7deed;
-  --color-sidebar-muted: #b4a2c0;
+  /* Brand */
+  --color-primary: #7b83eb;
+  --color-primary-hover: #6a72e2;
+  --color-accent: #7b83eb;
+  --color-plum: #262b4d;
+  --color-lilac: #eef0fd;
+  --color-lilac-2: #f5f6fe;
+  --color-sun: #f5e21b;
+  --color-pink: #f6c3ea;
+  --color-teal: #1cc8b8;
+  --color-coral: #f0506e;
 
-  --color-amber-bg: #fbf0de;
-  --color-amber-ink: #85591a;
-  --color-green-bg: #e3f3ea;
-  --color-green-ink: #2b6a48;
-  --color-red-bg: #fbe8ea;
-  --color-red-ink: #a23446;
+  /* Sidebar (white rail) */
+  --color-sidebar: #ffffff;
+  --color-sidebar-ink: #4b5179;
+  --color-sidebar-muted: #9198be;
 
-  --radius-card: 14px;
-  --shadow-card: 0 1px 2px rgb(54 33 62 / 0.04);
-  --shadow-pop: 0 14px 34px -10px rgb(54 33 62 / 0.28), 0 2px 6px rgb(54 33 62 / 0.08);
+  /* Status tones */
+  --color-amber-bg: #f5e21b;
+  --color-amber-ink: #262b4d;
+  --color-green-bg: #dcf6f3;
+  --color-green-ink: #12897d;
+  --color-red-bg: #fde5eb;
+  --color-red-ink: #d23d5c;
+
+  --radius-card: 28px;
+  --shadow-card: 0 18px 40px -24px rgb(91 99 216 / 0.38), 0 2px 6px -2px rgb(91 99 216 / 0.08);
+  --shadow-pop: 0 24px 48px -16px rgb(64 70 170 / 0.35), 0 4px 10px rgb(64 70 170 / 0.08);
+  --shadow-primary: 0 12px 24px -10px rgb(123 131 235 / 0.75);
 
   --animate-fade-in: fade-in 160ms ease-out;
   @keyframes fade-in {
@@ -48,9 +62,24 @@
 
 @layer base {
   html { -webkit-text-size-adjust: 100%; color-scheme: light; }
-  body { @apply bg-canvas font-sans text-ink antialiased; }
-  :focus-visible { @apply outline-2 outline-offset-2 outline-accent; }
-  ::selection { @apply bg-lilac text-plum; }
+  body {
+    @apply font-sans text-ink antialiased;
+    min-height: 100dvh;
+    background: linear-gradient(135deg, #c8d5f6 0%, #d5dbf8 48%, #c7bdf5 100%) fixed;
+  }
+  h1 { @apply font-display; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-primary; }
+  ::selection { @apply bg-sun text-ink; }
+}
+
+/* Small rotated label on coloured panels, as in "STATISTICS" / "SCREEN PLAY". */
+@utility label-vertical {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
 @utility tabular { font-variant-numeric: tabular-nums; }

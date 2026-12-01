@@ -8,7 +8,7 @@ import { Popover } from "@/components/shell/popover";
 import { useAction } from "@/components/shell/toast";
 import { DeleteCampaignButton } from "./campaign-card-menu";
 
-const item = "block w-full rounded-lg px-3 py-2 text-left text-sm text-ink-2 hover:bg-lilac-2 hover:text-ink";
+const item = "block w-full rounded-xl px-3 py-2 text-left text-sm font-semibold text-ink-2 hover:bg-lilac hover:text-primary";
 
 /** The prototype's "•••" campaign menu (campaignFrameHeader). */
 export function CampaignMoreMenu({ header }: { header: CampaignHeaderVM }) {
@@ -24,7 +24,7 @@ export function CampaignMoreMenu({ header }: { header: CampaignHeaderVM }) {
           label="More campaign actions"
           panelClassName="w-64 p-1.5"
           trigger={
-            <span className="flex h-[42px] w-11 cursor-pointer items-center justify-center rounded-lg border border-line-strong bg-surface text-muted hover:bg-lilac-2">
+            <span className="flex size-11 cursor-pointer items-center justify-center rounded-full bg-surface text-primary shadow-card hover:bg-lilac">
               •••
             </span>
           }
