@@ -1,0 +1,3514 @@
+{
+  "clients": [
+    {
+      "id": "rabbyt",
+      "name": "Rabbyt Hole",
+      "accent": "#887498"
+    }
+  ],
+  "partners": [
+    {
+      "id": "rh-partner",
+      "clientId": "rabbyt",
+      "name": "Campaign partner"
+    }
+  ],
+  "brands": [
+    {
+      "id": "rh-brand",
+      "clientId": "rabbyt",
+      "name": "Rabbyt campaigns"
+    },
+    {
+      "id": "rh-demo-food",
+      "clientId": "rabbyt",
+      "name": "Demo Orchard"
+    },
+    {
+      "id": "rh-demo-drinks",
+      "clientId": "rabbyt",
+      "name": "Demo Citrus"
+    },
+    {
+      "id": "brand-45",
+      "clientId": "rabbyt",
+      "name": "Demo Meadow"
+    },
+    {
+      "id": "brand-57",
+      "clientId": "rabbyt",
+      "name": "Demo Willow"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "mega-kombo-jimat",
+      "clientId": "rabbyt",
+      "partnerId": "rh-partner",
+      "brandId": "rh-brand",
+      "title": "Mega Kombo Jimat",
+      "marketId": "my",
+      "timezone": "MYT",
+      "templateId": "puzzle",
+      "version": "1.0",
+      "lifecycle": "Reference",
+      "period": "Historical reference · interval not supplied",
+      "setup": {
+        "entry": "ad",
+        "objective": "Result delivery investigation",
+        "reward": true,
+        "rewardRule": "Recorded internal award only; credit and redemption unknown.",
+        "orderRule": "",
+        "integration": "Off",
+        "note": ""
+      },
+      "brandIds": [
+        "rh-brand",
+        "rh-demo-food",
+        "rh-demo-drinks",
+        "brand-45"
+      ]
+    },
+    {
+      "id": "mixue",
+      "clientId": "rabbyt",
+      "partnerId": "rh-partner",
+      "brandId": "rh-brand",
+      "title": "Mixue · Fish & Match",
+      "marketId": "my",
+      "timezone": "MYT",
+      "templateId": "match",
+      "version": "1.0",
+      "lifecycle": "Reference",
+      "period": "Historical reference · interval not supplied",
+      "setup": {
+        "entry": "order",
+        "objective": "Qualifying order to completed play",
+        "reward": true,
+        "rewardRule": "Recorded internal award only; credit and redemption unknown.",
+        "orderRule": "Completed, paid order. Reversal withdraws unused entitlement; consumed entitlement cannot be reused.",
+        "integration": "Off",
+        "note": ""
+      },
+      "brandIds": [
+        "rh-brand",
+        "rh-demo-food",
+        "rh-demo-drinks"
+      ]
+    },
+    {
+      "id": "find-the-threat",
+      "clientId": "rabbyt",
+      "partnerId": "rh-partner",
+      "brandId": "rh-brand",
+      "title": "Find the Threat",
+      "marketId": "id",
+      "timezone": "WIB",
+      "templateId": "threat",
+      "version": "1.0",
+      "lifecycle": "Reference",
+      "period": "6–22 Nov 2026 · closeout unverified",
+      "setup": {
+        "entry": "ad",
+        "objective": "Qualifying game-page requests",
+        "reward": false,
+        "rewardRule": "",
+        "orderRule": "",
+        "integration": "Off",
+        "note": ""
+      },
+      "brandIds": [
+        "rh-brand",
+        "rh-demo-food",
+        "rh-demo-drinks"
+      ]
+    },
+    {
+      "id": "draft-2",
+      "clientId": "rabbyt",
+      "partnerId": "rh-partner",
+      "brandId": "rh-demo-drinks",
+      "brandIds": [
+        "rh-demo-drinks",
+        "rh-brand",
+        "rh-demo-food"
+      ],
+      "title": "Comet Launch · Demo",
+      "marketId": "my",
+      "timezone": "MYT",
+      "templateId": "game-1",
+      "gameId": "game-1",
+      "version": "1.0",
+      "lifecycle": "Draft",
+      "period": "Local draft · no live activity",
+      "setup": {
+        "entry": "qr",
+        "reward": false,
+        "rewardRule": "",
+        "orderRule": "",
+        "objective": "Simulated owned CTA",
+        "integration": "Off",
+        "note": ""
+      },
+      "archived": false
+    },
+    {
+      "id": "draft-59",
+      "clientId": "rabbyt",
+      "creationToken": "creation-56",
+      "createdBy": "local-admin",
+      "partnerId": "rh-partner",
+      "brandId": "rh-demo-food",
+      "brandIds": [
+        "rh-demo-food",
+        "brand-57",
+        "brand-45",
+        "rh-demo-drinks"
+      ],
+      "title": "Spring Perks · Demo",
+      "marketId": "my",
+      "timezone": "MYT",
+      "gameId": "rabbyt-game-puzzle",
+      "templateId": "puzzle",
+      "version": "1.0",
+      "lifecycle": "Draft",
+      "period": "Local draft · no live activity",
+      "setup": {
+        "entry": "qr",
+        "reward": true,
+        "rewardRule": "Record awards from the configured brand pools. Credit and redemption remain unverified.",
+        "orderRule": "",
+        "objective": "Completed games and recorded rewards",
+        "integration": "Off",
+        "note": ""
+      }
+    },
+    {
+      "id": "draft-155",
+      "clientId": "rabbyt",
+      "creationToken": "creation-154",
+      "createdBy": "local-admin",
+      "partnerId": "rh-partner",
+      "brandId": "rh-demo-food",
+      "brandIds": [
+        "rh-demo-food",
+        "brand-57"
+      ],
+      "title": "Reward Journeys · Demo",
+      "marketId": "my",
+      "timezone": "MYT",
+      "gameId": "rabbyt-game-puzzle",
+      "templateId": "puzzle",
+      "version": "1.0",
+      "lifecycle": "Draft",
+      "period": "Local draft · no live activity",
+      "setup": {
+        "entry": "qr",
+        "reward": true,
+        "rewardRule": "Record awards from the configured brand pools. Credit and redemption remain unverified.",
+        "orderRule": "",
+        "objective": "Completed games and recorded rewards",
+        "integration": "Off",
+        "note": ""
+      }
+    }
+  ],
+  "drafts": {
+    "draft-2": {
+      "setup": {
+        "entry": "qr",
+        "reward": true,
+        "orderRule": "",
+        "rewardRule": "Local demo award only when a requested reward is eligible and usable stock exists. A win alone does not guarantee an award.",
+        "objective": "Completed survival runs and recorded demo rewards",
+        "integration": "Off",
+        "note": ""
+      },
+      "reviewed": true,
+      "reviewedBy": "demo-jules",
+      "submittedBy": "demo-maya"
+    },
+    "mega-kombo-jimat": {
+      "setup": {
+        "entry": "ad",
+        "objective": "Result delivery investigation",
+        "reward": true,
+        "rewardRule": "Recorded internal award only; credit and redemption unknown.",
+        "orderRule": "",
+        "integration": "Off",
+        "note": ""
+      },
+      "reviewed": false,
+      "submittedBy": "local-admin"
+    },
+    "draft-59": {
+      "setup": {
+        "entry": "qr",
+        "reward": true,
+        "rewardRule": "Record awards from the configured brand pools. Credit and redemption remain unverified.",
+        "orderRule": "",
+        "objective": "Completed games and recorded rewards",
+        "integration": "Off",
+        "note": ""
+      },
+      "reviewed": true,
+      "submittedBy": "demo-maya",
+      "reviewedBy": "demo-jules"
+    },
+    "draft-155": {
+      "setup": {
+        "entry": "qr",
+        "reward": true,
+        "rewardRule": "Record awards from the configured brand pools. Credit and redemption remain unverified.",
+        "orderRule": "",
+        "objective": "Completed games and recorded rewards",
+        "integration": "Off",
+        "note": ""
+      },
+      "reviewed": false,
+      "submittedBy": "local-admin"
+    }
+  },
+  "caseEdits": {},
+  "activeClient": "rabbyt",
+  "role": "Rabbyt Super Admin",
+  "nextId": 238,
+  "schemaVersion": 2,
+  "games": [
+    {
+      "id": "rabbyt-game-puzzle",
+      "clientId": "rabbyt",
+      "name": "Puzzle",
+      "description": "A score-based starter game. Synthetic activity and editable local configuration.",
+      "hostUrl": "",
+      "protocol": "play-v1",
+      "legacyTemplateId": "puzzle",
+      "versions": [
+        {
+          "version": "1.0",
+          "capabilities": {
+            "scoring": "points",
+            "scoreUnit": "points",
+            "maxScore": 20000,
+            "winCondition": "score",
+            "duration": true,
+            "pageVisits": true,
+            "brands": true,
+            "city": true,
+            "devices": true,
+            "cumulative": false,
+            "rewardModes": [
+              "codes",
+              "grab"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rabbyt-game-match",
+      "clientId": "rabbyt",
+      "name": "Fish & Match",
+      "description": "Completion-based play. Score is not applicable; duration and outcomes are available.",
+      "hostUrl": "",
+      "protocol": "play-v1",
+      "legacyTemplateId": "match",
+      "versions": [
+        {
+          "version": "1.0",
+          "capabilities": {
+            "scoring": "none",
+            "scoreUnit": "",
+            "maxScore": null,
+            "winCondition": "completion",
+            "duration": true,
+            "pageVisits": true,
+            "brands": true,
+            "city": true,
+            "devices": true,
+            "cumulative": false,
+            "rewardModes": [
+              "codes"
+            ]
+          }
+        },
+        {
+          "version": "1.1",
+          "capabilities": {
+            "scoring": "none",
+            "scoreUnit": "",
+            "maxScore": null,
+            "winCondition": "completion",
+            "duration": true,
+            "pageVisits": true,
+            "brands": true,
+            "city": true,
+            "devices": true,
+            "cumulative": false,
+            "rewardModes": [
+              "codes"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rabbyt-game-threat",
+      "clientId": "rabbyt",
+      "name": "Find the Threat",
+      "description": "A mission game with a fixed-origin reporting capability.",
+      "hostUrl": "",
+      "protocol": "play-v1",
+      "legacyTemplateId": "threat",
+      "versions": [
+        {
+          "version": "1.0",
+          "capabilities": {
+            "scoring": "points",
+            "scoreUnit": "points",
+            "maxScore": 20000,
+            "winCondition": "mission",
+            "duration": true,
+            "pageVisits": true,
+            "brands": true,
+            "city": true,
+            "devices": true,
+            "cumulative": true,
+            "rewardModes": [
+              "grab"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "game-1",
+      "clientId": "rabbyt",
+      "name": "Comet Runner · Demo",
+      "description": "An original survival runner with a distance score and code-backed rewards. Registered through the UI.",
+      "hostUrl": "",
+      "protocol": "play-v1",
+      "versions": [
+        {
+          "version": "1.0",
+          "capabilities": {
+            "scoring": "custom",
+            "scoreUnit": "metres",
+            "maxScore": 2000,
+            "winCondition": "survival",
+            "duration": true,
+            "pageVisits": true,
+            "brands": true,
+            "city": true,
+            "devices": true,
+            "cumulative": false,
+            "rewardModes": [
+              "codes"
+            ]
+          }
+        },
+        {
+          "version": "1.1",
+          "capabilities": {
+            "scoring": "none",
+            "scoreUnit": "",
+            "maxScore": null,
+            "winCondition": "survival",
+            "duration": true,
+            "pageVisits": true,
+            "brands": true,
+            "city": true,
+            "devices": true,
+            "cumulative": false,
+            "rewardModes": [
+              "codes"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "playLimits": {
+    "mega-kombo-jimat": {
+      "identity": "demo-player",
+      "perPlayer": null,
+      "daily": null,
+      "total": null,
+      "timezone": "MYT",
+      "sessionSeconds": 900
+    },
+    "mixue": {
+      "identity": "demo-player",
+      "perPlayer": null,
+      "daily": null,
+      "total": null,
+      "timezone": "MYT",
+      "sessionSeconds": 900
+    },
+    "find-the-threat": {
+      "identity": "demo-player",
+      "perPlayer": null,
+      "daily": null,
+      "total": null,
+      "timezone": "WIB",
+      "sessionSeconds": 900
+    },
+    "draft-2": {
+      "identity": "demo-player",
+      "perPlayer": 1,
+      "daily": 1,
+      "total": 3,
+      "timezone": "MYT",
+      "sessionSeconds": 900
+    },
+    "draft-59": {
+      "identity": "demo-player",
+      "perPlayer": 2,
+      "daily": 100,
+      "total": 1000,
+      "timezone": "MYT",
+      "sessionSeconds": 900
+    },
+    "draft-155": {
+      "identity": "demo-player",
+      "perPlayer": null,
+      "daily": null,
+      "total": null,
+      "timezone": "MYT",
+      "sessionSeconds": 900
+    }
+  },
+  "rewards": [
+    {
+      "id": "mega-kombo-jimat-reward-1",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "brandId": "rh-brand",
+      "name": "Demo Rabbyt campaigns · RM1",
+      "faceValue": 1,
+      "currency": "MYR",
+      "unitCost": 0.7,
+      "fulfillment": "grab",
+      "quantity": 12,
+      "mockGrabId": "DEMO-REWARD-mega-kombo-jimat-reward-1",
+      "scoreMin": null,
+      "scoreMax": null,
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "id": "mega-kombo-jimat-reward-2",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "brandId": "rh-demo-food",
+      "name": "Demo Demo Orchard · RM3",
+      "faceValue": 3,
+      "currency": "MYR",
+      "unitCost": 2.0999999999999996,
+      "fulfillment": "grab",
+      "quantity": 16,
+      "mockGrabId": "DEMO-REWARD-mega-kombo-jimat-reward-2",
+      "scoreMin": null,
+      "scoreMax": null,
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "id": "mega-kombo-jimat-reward-3",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "brandId": "rh-demo-drinks",
+      "name": "Demo Demo Citrus · RM5",
+      "faceValue": 5,
+      "currency": "MYR",
+      "unitCost": null,
+      "fulfillment": "grab",
+      "quantity": 20,
+      "mockGrabId": "DEMO-REWARD-mega-kombo-jimat-reward-3",
+      "scoreMin": null,
+      "scoreMax": null,
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "id": "mixue-reward-1",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "brandId": "rh-brand",
+      "name": "Demo Rabbyt campaigns · RM1",
+      "faceValue": 1,
+      "currency": "MYR",
+      "unitCost": 0.7,
+      "fulfillment": "codes",
+      "quantity": 12,
+      "mockGrabId": "",
+      "scoreMin": null,
+      "scoreMax": null,
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "id": "mixue-reward-2",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "brandId": "rh-demo-food",
+      "name": "Demo Demo Orchard · RM3",
+      "faceValue": 3,
+      "currency": "MYR",
+      "unitCost": 2.0999999999999996,
+      "fulfillment": "codes",
+      "quantity": 16,
+      "mockGrabId": "",
+      "scoreMin": null,
+      "scoreMax": null,
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "id": "mixue-reward-3",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "brandId": "rh-demo-drinks",
+      "name": "Demo Demo Citrus · RM5",
+      "faceValue": 5,
+      "currency": "MYR",
+      "unitCost": null,
+      "fulfillment": "codes",
+      "quantity": 20,
+      "mockGrabId": "",
+      "scoreMin": null,
+      "scoreMax": null,
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "campaignId": "draft-2",
+      "brandId": "rh-demo-drinks",
+      "name": "Demo Citrus · RM3 Comet reward",
+      "faceValue": 3,
+      "currency": "MYR",
+      "unitCost": 1.5,
+      "fulfillment": "codes",
+      "quantity": 0,
+      "mockGrabId": "",
+      "scoreMin": 300,
+      "scoreMax": 2000,
+      "id": "reward-3",
+      "clientId": "rabbyt",
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "campaignId": "mega-kombo-jimat",
+      "brandId": "rh-demo-food",
+      "name": "Demo Orchard · RM3 code pool",
+      "faceValue": 3,
+      "currency": "MYR",
+      "unitCost": 1,
+      "fulfillment": "codes",
+      "quantity": 0,
+      "mockGrabId": "",
+      "scoreMin": null,
+      "scoreMax": null,
+      "id": "reward-40",
+      "clientId": "rabbyt",
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "campaignId": "draft-59",
+      "brandId": "rh-demo-food",
+      "name": "Demo Orchard · RM3",
+      "faceValue": 3,
+      "currency": "MYR",
+      "unitCost": 2,
+      "fulfillment": "grab",
+      "quantity": 270,
+      "mockGrabId": "DEMO-REWARD-reward-61",
+      "scoreMin": null,
+      "scoreMax": null,
+      "id": "reward-61",
+      "clientId": "rabbyt",
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "campaignId": "draft-59",
+      "brandId": "brand-57",
+      "name": "Demo Willow · RM5",
+      "faceValue": 5,
+      "currency": "MYR",
+      "unitCost": null,
+      "fulfillment": "codes",
+      "quantity": 0,
+      "mockGrabId": "",
+      "scoreMin": null,
+      "scoreMax": null,
+      "plannedQuantity": 10,
+      "id": "reward-62",
+      "clientId": "rabbyt",
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "campaignId": "draft-59",
+      "brandId": "brand-45",
+      "name": "Demo Meadow · RM4",
+      "faceValue": 4,
+      "currency": "MYR",
+      "unitCost": null,
+      "fulfillment": "grab",
+      "quantity": 30,
+      "mockGrabId": "DEMO-REWARD-reward-78",
+      "scoreMin": null,
+      "scoreMax": null,
+      "id": "reward-78",
+      "clientId": "rabbyt",
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "campaignId": "draft-59",
+      "brandId": "rh-demo-drinks",
+      "name": "Demo Citrus · RM2",
+      "faceValue": 2,
+      "currency": "MYR",
+      "unitCost": null,
+      "fulfillment": "grab",
+      "quantity": 40,
+      "mockGrabId": "DEMO-REWARD-reward-99",
+      "scoreMin": null,
+      "scoreMax": null,
+      "id": "reward-99",
+      "clientId": "rabbyt",
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "campaignId": "draft-155",
+      "brandId": "rh-demo-food",
+      "name": "Orchard discovery kit",
+      "kind": "product",
+      "instructions": "",
+      "faceValue": 49,
+      "currency": "MYR",
+      "unitCost": 18,
+      "fulfillment": "manual",
+      "quantity": 24,
+      "mockGrabId": "",
+      "scoreMin": null,
+      "scoreMax": null,
+      "id": "reward-157",
+      "clientId": "rabbyt",
+      "deliveryUrl": ""
+    },
+    {
+      "campaignId": "draft-155",
+      "brandId": "brand-57",
+      "name": "Willow loyalty boost",
+      "kind": "points",
+      "pointsValue": 250,
+      "instructions": "",
+      "faceValue": 0,
+      "currency": "MYR",
+      "unitCost": null,
+      "fulfillment": "instant",
+      "quantity": 60,
+      "mockGrabId": "",
+      "scoreMin": null,
+      "scoreMax": null,
+      "id": "reward-158",
+      "clientId": "rabbyt",
+      "deliveryUrl": ""
+    },
+    {
+      "campaignId": "draft-155",
+      "brandId": "brand-57",
+      "name": "Willow tasting session",
+      "kind": "experience",
+      "instructions": "",
+      "faceValue": 0,
+      "currency": "MYR",
+      "unitCost": null,
+      "fulfillment": "manual",
+      "quantity": 12,
+      "mockGrabId": "",
+      "scoreMin": null,
+      "scoreMax": null,
+      "id": "reward-162",
+      "clientId": "rabbyt",
+      "creationToken": "reward-creation-161",
+      "createdBy": "local-admin",
+      "deliveryUrl": ""
+    },
+    {
+      "campaignId": "draft-155",
+      "brandId": "rh-demo-food",
+      "name": "Orchard digital collection",
+      "kind": "digital",
+      "instructions": "",
+      "deliveryUrl": "",
+      "faceValue": 0,
+      "currency": "MYR",
+      "unitCost": null,
+      "fulfillment": "instant",
+      "quantity": 40,
+      "mockGrabId": "",
+      "scoreMin": null,
+      "scoreMax": null,
+      "id": "reward-166",
+      "clientId": "rabbyt",
+      "creationToken": "reward-creation-165",
+      "createdBy": "local-admin"
+    },
+    {
+      "campaignId": "draft-155",
+      "brandId": "brand-57",
+      "name": "Willow insiders pass",
+      "kind": "custom",
+      "customType": "Membership upgrade",
+      "instructions": "",
+      "faceValue": 0,
+      "currency": "MYR",
+      "unitCost": null,
+      "fulfillment": "manual",
+      "quantity": 8,
+      "mockGrabId": "",
+      "scoreMin": null,
+      "scoreMax": null,
+      "id": "reward-170",
+      "clientId": "rabbyt",
+      "creationToken": "reward-creation-169",
+      "createdBy": "local-admin",
+      "deliveryUrl": ""
+    },
+    {
+      "campaignId": "draft-155",
+      "brandId": "rh-demo-food",
+      "name": "Orchard RM5 thank-you",
+      "kind": "voucher",
+      "faceValue": 5,
+      "currency": "MYR",
+      "unitCost": null,
+      "fulfillment": "codes",
+      "quantity": 0,
+      "mockGrabId": "",
+      "scoreMin": null,
+      "scoreMax": null,
+      "plannedQuantity": 10,
+      "id": "reward-174",
+      "clientId": "rabbyt",
+      "creationToken": "reward-creation-173",
+      "createdBy": "local-admin",
+      "instructions": "",
+      "deliveryUrl": ""
+    },
+    {
+      "tierId": "tier-207",
+      "tierName": "Silver",
+      "campaignId": "draft-155",
+      "brandId": "rh-demo-food",
+      "name": "Orchard Silver · RM5",
+      "kind": "voucher",
+      "faceValue": 5,
+      "currency": "MYR",
+      "unitCost": null,
+      "fulfillment": "codes",
+      "quantity": 0,
+      "mockGrabId": "",
+      "scoreMin": 100,
+      "scoreMax": 199,
+      "plannedQuantity": 8,
+      "id": "reward-208",
+      "clientId": "rabbyt",
+      "creationToken": "reward-creation-206",
+      "createdBy": "local-admin",
+      "startsAt": "2026-11-22T01:00:00.000Z",
+      "expiresAt": "2026-12-31T15:59:00.000Z",
+      "instructions": "",
+      "deliveryUrl": ""
+    }
+  ],
+  "vouchers": [
+    {
+      "id": "mixue-reward-1-code-1",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-001",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-1-code-2",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-002",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-1-code-3",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-003",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-1-code-4",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-004",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-1-code-5",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-005",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-1-code-6",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-006",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-1-code-7",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-007",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-1-code-8",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-008",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-1-code-9",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-009",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-1-code-10",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-010",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-1-code-11",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-011",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-1-code-12",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-1",
+      "code": "DEMO-MIXUE-REWARD-1-012",
+      "startsAt": null,
+      "expiresAt": "2026-11-21T00:00:00.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-1",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-001",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": "DEMO-MX-002"
+    },
+    {
+      "id": "mixue-reward-2-code-2",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-002",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": "DEMO-MX-005"
+    },
+    {
+      "id": "mixue-reward-2-code-3",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-003",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-4",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-004",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-5",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-005",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-6",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-006",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-7",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-007",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-8",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-008",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-9",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-009",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-10",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-010",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-11",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-011",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-12",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-012",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-13",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-013",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-14",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-014",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-15",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-015",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-2-code-16",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-2",
+      "code": "DEMO-MIXUE-REWARD-2-016",
+      "startsAt": null,
+      "expiresAt": "2026-11-21T00:00:00.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-1",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-001",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-2",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-002",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-3",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-003",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-4",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-004",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-5",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-005",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-6",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-006",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-7",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-007",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-8",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-008",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-9",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-009",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-10",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-010",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-11",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-011",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-12",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-012",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-13",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-013",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-14",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-014",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-15",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-015",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-16",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-016",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-17",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-017",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-18",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-018",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-19",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-019",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "mixue-reward-3-code-20",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "rewardId": "mixue-reward-3",
+      "code": "DEMO-MIXUE-REWARD-3-020",
+      "startsAt": null,
+      "expiresAt": "2026-11-21T00:00:00.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-4",
+      "clientId": "rabbyt",
+      "campaignId": "draft-2",
+      "rewardId": "reward-3",
+      "code": "DEMO-COMET-001",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": "DEMO-LOCAL-8"
+    },
+    {
+      "id": "voucher-5",
+      "clientId": "rabbyt",
+      "campaignId": "draft-2",
+      "rewardId": "reward-3",
+      "code": "DEMO-COMET-002",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-6",
+      "clientId": "rabbyt",
+      "campaignId": "draft-2",
+      "rewardId": "reward-3",
+      "code": "DEMO-COMET-003",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-41",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "rewardId": "reward-40",
+      "code": "DEMO-ORCHARD-BRAND-001",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-42",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "rewardId": "reward-40",
+      "code": "DEMO-ORCHARD-BRAND-002",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-43",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "rewardId": "reward-40",
+      "code": "DEMO-ORCHARD-BRAND-003",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-63",
+      "clientId": "rabbyt",
+      "campaignId": "draft-59",
+      "rewardId": "reward-62",
+      "code": "DEMO-SPRING-WILLOW-001",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-64",
+      "clientId": "rabbyt",
+      "campaignId": "draft-59",
+      "rewardId": "reward-62",
+      "code": "DEMO-SPRING-WILLOW-002",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-65",
+      "clientId": "rabbyt",
+      "campaignId": "draft-59",
+      "rewardId": "reward-62",
+      "code": "DEMO-SPRING-WILLOW-003",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-75",
+      "clientId": "rabbyt",
+      "campaignId": "draft-59",
+      "rewardId": "reward-62",
+      "code": "DEMO-SPRING-EDIT-004",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-76",
+      "clientId": "rabbyt",
+      "campaignId": "draft-59",
+      "rewardId": "reward-62",
+      "code": "DEMO-SPRING-EDIT-005",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-86",
+      "clientId": "rabbyt",
+      "campaignId": "draft-59",
+      "rewardId": "reward-62",
+      "code": "DEMO-SPRING-LATEST-006",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-175",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "rewardId": "reward-174",
+      "code": "DEMO-JOURNEY-001",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-176",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "rewardId": "reward-174",
+      "code": "DEMO-JOURNEY-002",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-177",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "rewardId": "reward-174",
+      "code": "DEMO-JOURNEY-003",
+      "startsAt": null,
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-209",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "rewardId": "reward-208",
+      "code": "DEMO-SILVER-ORCHARD-001",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": "DEMO-SESSION-223"
+    },
+    {
+      "id": "voucher-210",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "rewardId": "reward-208",
+      "code": "DEMO-SILVER-ORCHARD-002",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    },
+    {
+      "id": "voucher-211",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "rewardId": "reward-208",
+      "code": "DEMO-SILVER-ORCHARD-003",
+      "startsAt": null,
+      "expiresAt": null,
+      "assignedPlayId": null
+    }
+  ],
+  "activity": [
+    {
+      "id": "DEMO-KJ-001",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "brandId": null,
+      "playerKey": "DEMO-PREVIEW-PLAYER-1",
+      "startedAt": "2026-11-21T15:59:59.000Z",
+      "finishedAt": null,
+      "outcome": "dropped",
+      "score": null,
+      "durationSeconds": null,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": null,
+      "os": "Unknown",
+      "device": "Unknown",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-002",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-food",
+      "playerKey": "DEMO-PREVIEW-PLAYER-2",
+      "startedAt": "2026-11-21T16:00:00.000Z",
+      "finishedAt": "2026-11-21T16:00:43.000Z",
+      "outcome": "won",
+      "score": 223,
+      "durationSeconds": 43,
+      "rewardId": "mega-kombo-jimat-reward-2",
+      "award": "awarded",
+      "delivery": "sent",
+      "city": "Penang",
+      "os": "iOS",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-003",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-drinks",
+      "playerKey": "DEMO-PREVIEW-PLAYER-3",
+      "startedAt": "2026-11-21T17:00:00.000Z",
+      "finishedAt": "2026-11-21T17:00:51.000Z",
+      "outcome": "lost",
+      "score": 296,
+      "durationSeconds": 51,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Johor Bahru",
+      "os": "Android",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-004",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "brandId": "rh-brand",
+      "playerKey": "DEMO-PREVIEW-PLAYER-1",
+      "startedAt": "2026-11-22T03:15:00.000Z",
+      "finishedAt": null,
+      "outcome": "rejected",
+      "score": null,
+      "durationSeconds": null,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Kuala Lumpur",
+      "os": "Android",
+      "device": "Tablet",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-005",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-food",
+      "playerKey": "DEMO-PREVIEW-PLAYER-2",
+      "startedAt": "2026-11-22T16:00:00.000Z",
+      "finishedAt": "2026-11-22T16:01:07.000Z",
+      "outcome": "won",
+      "score": 442,
+      "durationSeconds": 67,
+      "rewardId": "mega-kombo-jimat-reward-2",
+      "award": "awarded",
+      "delivery": "pending",
+      "city": "Penang",
+      "os": "iOS",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-006",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-drinks",
+      "playerKey": "DEMO-PREVIEW-PLAYER-3",
+      "startedAt": "2026-11-22T16:30:00.000Z",
+      "finishedAt": "2026-11-22T16:31:15.000Z",
+      "outcome": "won",
+      "score": 515,
+      "durationSeconds": 75,
+      "rewardId": null,
+      "award": "eligible_unissued",
+      "delivery": "not_applicable",
+      "city": "Johor Bahru",
+      "os": "Other",
+      "device": "Desktop",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-007",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "brandId": "rh-brand",
+      "playerKey": "DEMO-PREVIEW-PLAYER-1",
+      "startedAt": "2026-11-22T17:00:00.000Z",
+      "finishedAt": null,
+      "outcome": "in_progress",
+      "score": null,
+      "durationSeconds": null,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Kuala Lumpur",
+      "os": "Android",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-001",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "gameId": "rabbyt-game-match",
+      "gameVersion": "1.0",
+      "brandId": null,
+      "playerKey": "DEMO-PREVIEW-PLAYER-1",
+      "startedAt": "2026-11-21T15:59:59.000Z",
+      "finishedAt": null,
+      "outcome": "dropped",
+      "score": null,
+      "durationSeconds": null,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": null,
+      "os": "Unknown",
+      "device": "Unknown",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-002",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "gameId": "rabbyt-game-match",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-food",
+      "playerKey": "DEMO-PREVIEW-PLAYER-2",
+      "startedAt": "2026-11-21T16:00:00.000Z",
+      "finishedAt": "2026-11-21T16:00:43.000Z",
+      "outcome": "won",
+      "score": null,
+      "durationSeconds": 43,
+      "rewardId": "mixue-reward-2",
+      "award": "awarded",
+      "delivery": "not_applicable",
+      "city": "Penang",
+      "os": "iOS",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-003",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "gameId": "rabbyt-game-match",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-drinks",
+      "playerKey": "DEMO-PREVIEW-PLAYER-3",
+      "startedAt": "2026-11-21T17:00:00.000Z",
+      "finishedAt": "2026-11-21T17:00:51.000Z",
+      "outcome": "lost",
+      "score": null,
+      "durationSeconds": 51,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Johor Bahru",
+      "os": "Android",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-004",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "gameId": "rabbyt-game-match",
+      "gameVersion": "1.0",
+      "brandId": "rh-brand",
+      "playerKey": "DEMO-PREVIEW-PLAYER-1",
+      "startedAt": "2026-11-22T03:15:00.000Z",
+      "finishedAt": null,
+      "outcome": "rejected",
+      "score": null,
+      "durationSeconds": null,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Kuala Lumpur",
+      "os": "Android",
+      "device": "Tablet",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-005",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "gameId": "rabbyt-game-match",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-food",
+      "playerKey": "DEMO-PREVIEW-PLAYER-2",
+      "startedAt": "2026-11-22T16:00:00.000Z",
+      "finishedAt": "2026-11-22T16:01:07.000Z",
+      "outcome": "won",
+      "score": null,
+      "durationSeconds": 67,
+      "rewardId": "mixue-reward-2",
+      "award": "awarded",
+      "delivery": "not_applicable",
+      "city": "Penang",
+      "os": "iOS",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-006",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "gameId": "rabbyt-game-match",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-drinks",
+      "playerKey": "DEMO-PREVIEW-PLAYER-3",
+      "startedAt": "2026-11-22T16:30:00.000Z",
+      "finishedAt": "2026-11-22T16:31:15.000Z",
+      "outcome": "won",
+      "score": null,
+      "durationSeconds": 75,
+      "rewardId": null,
+      "award": "eligible_unissued",
+      "delivery": "not_applicable",
+      "city": "Johor Bahru",
+      "os": "Other",
+      "device": "Desktop",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-007",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "gameId": "rabbyt-game-match",
+      "gameVersion": "1.0",
+      "brandId": "rh-brand",
+      "playerKey": "DEMO-PREVIEW-PLAYER-1",
+      "startedAt": "2026-11-22T17:00:00.000Z",
+      "finishedAt": null,
+      "outcome": "in_progress",
+      "score": null,
+      "durationSeconds": null,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Kuala Lumpur",
+      "os": "Android",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-001",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "gameId": "rabbyt-game-threat",
+      "gameVersion": "1.0",
+      "brandId": null,
+      "playerKey": "DEMO-PREVIEW-PLAYER-1",
+      "startedAt": "2026-11-21T15:59:59.000Z",
+      "finishedAt": null,
+      "outcome": "dropped",
+      "score": null,
+      "durationSeconds": null,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": null,
+      "os": "Unknown",
+      "device": "Unknown",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-002",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "gameId": "rabbyt-game-threat",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-food",
+      "playerKey": "DEMO-PREVIEW-PLAYER-2",
+      "startedAt": "2026-11-21T16:00:00.000Z",
+      "finishedAt": "2026-11-21T16:00:43.000Z",
+      "outcome": "won",
+      "score": 223,
+      "durationSeconds": 43,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Bandung",
+      "os": "iOS",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-003",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "gameId": "rabbyt-game-threat",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-drinks",
+      "playerKey": "DEMO-PREVIEW-PLAYER-3",
+      "startedAt": "2026-11-21T17:00:00.000Z",
+      "finishedAt": "2026-11-21T17:00:51.000Z",
+      "outcome": "lost",
+      "score": 296,
+      "durationSeconds": 51,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Jakarta",
+      "os": "Android",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-004",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "gameId": "rabbyt-game-threat",
+      "gameVersion": "1.0",
+      "brandId": "rh-brand",
+      "playerKey": "DEMO-PREVIEW-PLAYER-1",
+      "startedAt": "2026-11-22T03:15:00.000Z",
+      "finishedAt": null,
+      "outcome": "rejected",
+      "score": null,
+      "durationSeconds": null,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Bandung",
+      "os": "Android",
+      "device": "Tablet",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-005",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "gameId": "rabbyt-game-threat",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-food",
+      "playerKey": "DEMO-PREVIEW-PLAYER-2",
+      "startedAt": "2026-11-22T16:00:00.000Z",
+      "finishedAt": "2026-11-22T16:01:07.000Z",
+      "outcome": "won",
+      "score": 442,
+      "durationSeconds": 67,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Jakarta",
+      "os": "iOS",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-006",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "gameId": "rabbyt-game-threat",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-drinks",
+      "playerKey": "DEMO-PREVIEW-PLAYER-3",
+      "startedAt": "2026-11-22T16:30:00.000Z",
+      "finishedAt": "2026-11-22T16:31:15.000Z",
+      "outcome": "won",
+      "score": 515,
+      "durationSeconds": 75,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Bandung",
+      "os": "Other",
+      "device": "Desktop",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-007",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "gameId": "rabbyt-game-threat",
+      "gameVersion": "1.0",
+      "brandId": "rh-brand",
+      "playerKey": "DEMO-PREVIEW-PLAYER-1",
+      "startedAt": "2026-11-22T17:00:00.000Z",
+      "finishedAt": null,
+      "outcome": "in_progress",
+      "score": null,
+      "durationSeconds": null,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Jakarta",
+      "os": "Android",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-8",
+      "clientId": "rabbyt",
+      "campaignId": "draft-2",
+      "gameId": "game-1",
+      "gameVersion": "1.0",
+      "playerKey": "DEMO-PREVIEW-PLAYER-4",
+      "startedAt": "2026-11-22T10:00:00.000Z",
+      "finishedAt": "2026-11-22T10:00:45.000Z",
+      "outcome": "won",
+      "brandId": "rh-demo-drinks",
+      "score": 400,
+      "durationSeconds": 45,
+      "rewardId": "reward-3",
+      "award": "awarded",
+      "delivery": "not_applicable",
+      "city": "Kuala Lumpur",
+      "os": "iOS",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-9",
+      "clientId": "rabbyt",
+      "campaignId": "draft-2",
+      "gameId": "game-1",
+      "gameVersion": "1.0",
+      "playerKey": "DEMO-PREVIEW-PLAYER-5",
+      "startedAt": "2026-11-22T12:00:00.000Z",
+      "finishedAt": "2026-11-22T12:00:30.000Z",
+      "outcome": "lost",
+      "brandId": "rh-demo-food",
+      "score": 120,
+      "durationSeconds": 30,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": "Penang",
+      "os": "Android",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-10",
+      "clientId": "rabbyt",
+      "campaignId": "draft-2",
+      "gameId": "game-1",
+      "gameVersion": "1.0",
+      "playerKey": "DEMO-PREVIEW-PLAYER-6",
+      "startedAt": "2026-11-22T13:00:00.000Z",
+      "finishedAt": null,
+      "outcome": "rejected",
+      "brandId": null,
+      "score": null,
+      "durationSeconds": null,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "city": null,
+      "os": "Unknown",
+      "device": "Unknown",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-181",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "playerKey": "DEMO-PREVIEW-PLAYER-7",
+      "startedAt": "2026-11-22T12:00:00.000Z",
+      "finishedAt": "2026-11-22T12:00:01.000Z",
+      "outcome": "won",
+      "brandId": "rh-demo-food",
+      "score": 0,
+      "durationSeconds": 1,
+      "rewardId": "reward-157",
+      "award": "awarded",
+      "delivery": "not_applicable",
+      "city": null,
+      "os": "Unknown",
+      "device": "Unknown",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-189",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "playerKey": "DEMO-PREVIEW-PLAYER-8",
+      "startedAt": "2026-11-22T12:00:00.000Z",
+      "finishedAt": "2026-11-22T12:00:01.000Z",
+      "outcome": "won",
+      "brandId": "brand-57",
+      "score": 0,
+      "durationSeconds": 1,
+      "rewardId": "reward-158",
+      "award": "awarded",
+      "delivery": "not_applicable",
+      "city": null,
+      "os": "Unknown",
+      "device": "Unknown",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-192",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "playerKey": "DEMO-PREVIEW-PLAYER-9",
+      "startedAt": "2026-11-22T12:00:00.000Z",
+      "finishedAt": "2026-11-22T12:00:01.000Z",
+      "outcome": "won",
+      "brandId": "rh-demo-food",
+      "score": 0,
+      "durationSeconds": 1,
+      "rewardId": "reward-166",
+      "award": "awarded",
+      "delivery": "not_applicable",
+      "city": null,
+      "os": "Unknown",
+      "device": "Unknown",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-195",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "playerKey": "DEMO-PREVIEW-PLAYER-10",
+      "startedAt": "2026-11-22T12:00:00.000Z",
+      "finishedAt": "2026-11-22T12:00:01.000Z",
+      "outcome": "won",
+      "brandId": "brand-57",
+      "score": 0,
+      "durationSeconds": 1,
+      "rewardId": "reward-162",
+      "award": "awarded",
+      "delivery": "not_applicable",
+      "city": null,
+      "os": "Unknown",
+      "device": "Unknown",
+      "cta": false,
+      "source": "Synthetic demo"
+    },
+    {
+      "platformSessionId": "DEMO-SESSION-223",
+      "id": "DEMO-SESSION-223",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-food",
+      "playerKey": "DEMO-PREVIEW-PLAYER-11",
+      "startedAt": "2026-11-22T12:00:00.000Z",
+      "finishedAt": "2026-11-22T12:00:30.000Z",
+      "outcome": "won",
+      "score": 150,
+      "durationSeconds": 20,
+      "rewardId": "reward-208",
+      "award": "awarded",
+      "delivery": "not_applicable",
+      "resultDelivery": "sent",
+      "city": "Kuala Lumpur",
+      "os": "Android",
+      "device": "Mobile",
+      "cta": false,
+      "source": "Synthetic demo",
+      "missionKey": null,
+      "missionCompleted": null,
+      "endReason": null,
+      "rewardTierId": "tier-207",
+      "rewardTierName": "Silver"
+    },
+    {
+      "platformSessionId": "DEMO-SESSION-229",
+      "id": "DEMO-SESSION-229",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "gameId": "rabbyt-game-puzzle",
+      "gameVersion": "1.0",
+      "brandId": "rh-demo-food",
+      "playerKey": "DEMO-PREVIEW-PLAYER-12",
+      "startedAt": "2026-11-22T12:00:00.000Z",
+      "finishedAt": null,
+      "outcome": "dropped",
+      "score": null,
+      "durationSeconds": null,
+      "rewardId": null,
+      "award": "none",
+      "delivery": "not_applicable",
+      "resultDelivery": "pending",
+      "city": null,
+      "os": "Unknown",
+      "device": "Unknown",
+      "cta": false,
+      "source": "Synthetic demo"
+    }
+  ],
+  "pageVisits": [
+    {
+      "id": "DEMO-KJ-001-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "at": "2026-11-21T15:59:59.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-001-extra-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "at": "2026-11-21T15:59:59.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-002-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "at": "2026-11-21T16:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-003-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "at": "2026-11-21T17:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-003-extra-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "at": "2026-11-21T17:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-004-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "at": "2026-11-22T03:15:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-005-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "at": "2026-11-22T16:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-005-extra-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "at": "2026-11-22T16:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-006-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "at": "2026-11-22T16:30:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-007-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "at": "2026-11-22T17:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-KJ-007-extra-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "at": "2026-11-22T17:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-001-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "at": "2026-11-21T15:59:59.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-002-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "at": "2026-11-21T16:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-002-extra-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "at": "2026-11-21T16:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-003-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "at": "2026-11-21T17:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-004-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "at": "2026-11-22T03:15:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-004-extra-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "at": "2026-11-22T03:15:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-005-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "at": "2026-11-22T16:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-006-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "at": "2026-11-22T16:30:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-006-extra-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "at": "2026-11-22T16:30:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-MX-007-visit",
+      "clientId": "rabbyt",
+      "campaignId": "mixue",
+      "at": "2026-11-22T17:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-001-visit",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "at": "2026-11-21T15:59:59.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-001-extra-visit",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "at": "2026-11-21T15:59:59.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-002-visit",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "at": "2026-11-21T16:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-003-visit",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "at": "2026-11-21T17:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-003-extra-visit",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "at": "2026-11-21T17:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-004-visit",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "at": "2026-11-22T03:15:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-005-visit",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "at": "2026-11-22T16:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-005-extra-visit",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "at": "2026-11-22T16:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-006-visit",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "at": "2026-11-22T16:30:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-007-visit",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "at": "2026-11-22T17:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-FT-007-extra-visit",
+      "clientId": "rabbyt",
+      "campaignId": "find-the-threat",
+      "at": "2026-11-22T17:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-8-visit",
+      "clientId": "rabbyt",
+      "campaignId": "draft-2",
+      "at": "2026-11-22T10:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-9-visit",
+      "clientId": "rabbyt",
+      "campaignId": "draft-2",
+      "at": "2026-11-22T12:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-10-visit",
+      "clientId": "rabbyt",
+      "campaignId": "draft-2",
+      "at": "2026-11-22T13:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-181-visit",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "at": "2026-11-22T12:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-189-visit",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "at": "2026-11-22T12:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-192-visit",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "at": "2026-11-22T12:00:00.000Z",
+      "source": "Synthetic demo"
+    },
+    {
+      "id": "DEMO-LOCAL-195-visit",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "at": "2026-11-22T12:00:00.000Z",
+      "source": "Synthetic demo"
+    }
+  ],
+  "imports": [
+    {
+      "id": "import-7",
+      "clientId": "rabbyt",
+      "campaignId": "draft-2",
+      "rewardId": "reward-3",
+      "added": 3,
+      "skipped": 0
+    },
+    {
+      "id": "import-44",
+      "clientId": "rabbyt",
+      "campaignId": "mega-kombo-jimat",
+      "rewardId": "reward-40",
+      "added": 3,
+      "skipped": 0
+    },
+    {
+      "id": "import-66",
+      "clientId": "rabbyt",
+      "campaignId": "draft-59",
+      "rewardId": "reward-62",
+      "added": 3,
+      "skipped": 0
+    },
+    {
+      "id": "import-77",
+      "clientId": "rabbyt",
+      "campaignId": "draft-59",
+      "rewardId": "reward-62",
+      "added": 2,
+      "skipped": 0
+    },
+    {
+      "id": "import-87",
+      "clientId": "rabbyt",
+      "campaignId": "draft-59",
+      "rewardId": "reward-62",
+      "added": 1,
+      "skipped": 0
+    },
+    {
+      "id": "import-178",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "rewardId": "reward-174",
+      "added": 3,
+      "skipped": 0
+    },
+    {
+      "id": "import-212",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "rewardId": "reward-208",
+      "added": 3,
+      "skipped": 0
+    }
+  ],
+  "access": {
+    "version": 1,
+    "sessionUserId": "local-admin",
+    "users": [
+      {
+        "id": "local-admin",
+        "name": "Rabbyt administrator",
+        "email": "demo-member-1@example.test",
+        "status": "active",
+        "platformAdmin": true
+      },
+      {
+        "id": "demo-alex",
+        "name": "Alex Morgan",
+        "email": "demo-member-2@example.test",
+        "status": "active",
+        "platformAdmin": false
+      },
+      {
+        "id": "demo-sam",
+        "name": "Sam Lee",
+        "email": "demo-member-3@example.test",
+        "status": "active",
+        "platformAdmin": false
+      },
+      {
+        "id": "demo-maya",
+        "name": "Maya Tan",
+        "email": "demo-member-4@example.test",
+        "status": "active",
+        "platformAdmin": false
+      },
+      {
+        "id": "demo-jules",
+        "name": "Jules Lim",
+        "email": "demo-member-5@example.test",
+        "status": "active",
+        "platformAdmin": false
+      },
+      {
+        "id": "demo-taylor",
+        "name": "Taylor Park",
+        "email": "demo-member-6@example.test",
+        "status": "active",
+        "platformAdmin": false
+      },
+      {
+        "id": "user-14",
+        "name": "Demo member 7",
+        "email": "demo-member-7@example.test",
+        "status": "active",
+        "platformAdmin": false
+      },
+      {
+        "id": "user-37",
+        "name": "Demo member 8",
+        "email": "demo-member-8@example.test",
+        "status": "active",
+        "platformAdmin": false
+      },
+      {
+        "id": "user-49",
+        "name": "Demo member 9",
+        "email": "demo-member-9@example.test",
+        "status": "active",
+        "platformAdmin": false
+      },
+      {
+        "id": "user-69",
+        "name": "Demo member 10",
+        "email": "demo-member-10@example.test",
+        "status": "active",
+        "platformAdmin": false
+      },
+      {
+        "id": "user-82",
+        "name": "Demo member 11",
+        "email": "demo-member-11@example.test",
+        "status": "active",
+        "platformAdmin": false
+      }
+    ],
+    "roles": [
+      {
+        "id": "workspace-admin",
+        "workspaceId": null,
+        "name": "Workspace admin",
+        "description": "Manage this workspace, its members, games and every campaign.",
+        "builtin": true,
+        "permissions": [
+          "workspace.view",
+          "workspace.edit",
+          "audit.view",
+          "members.manage",
+          "roles.manage",
+          "games.view",
+          "games.manage",
+          "campaign.create",
+          "campaign.view",
+          "campaign.settings.view",
+          "campaign.edit",
+          "campaign.approve",
+          "brands.view",
+          "rewards.view",
+          "rewards.manage",
+          "vouchers.import",
+          "ops.view",
+          "ops.edit",
+          "reports.view",
+          "reports.export",
+          "partner.view",
+          "activity.simulate"
+        ]
+      },
+      {
+        "id": "ops",
+        "workspaceId": null,
+        "name": "Ops",
+        "description": "Investigate cases, check stock and import codes. Campaign setup is read-only.",
+        "builtin": true,
+        "permissions": [
+          "workspace.view",
+          "campaign.view",
+          "campaign.settings.view",
+          "brands.view",
+          "rewards.view",
+          "vouchers.import",
+          "ops.view",
+          "ops.edit",
+          "reports.view",
+          "reports.export",
+          "partner.view"
+        ]
+      },
+      {
+        "id": "campaign-owner",
+        "workspaceId": null,
+        "name": "Campaign owner",
+        "description": "Prepare campaigns and rewards, then request approval.",
+        "builtin": true,
+        "permissions": [
+          "workspace.view",
+          "games.view",
+          "campaign.create",
+          "campaign.view",
+          "campaign.settings.view",
+          "campaign.edit",
+          "brands.view",
+          "rewards.view",
+          "rewards.manage",
+          "vouchers.import",
+          "reports.view",
+          "reports.export",
+          "partner.view"
+        ]
+      },
+      {
+        "id": "approver",
+        "workspaceId": null,
+        "name": "Designated approver",
+        "description": "Review setup and approve report snapshots. Cannot edit setup or import stock.",
+        "builtin": true,
+        "permissions": [
+          "workspace.view",
+          "campaign.view",
+          "campaign.settings.view",
+          "campaign.approve",
+          "brands.view",
+          "rewards.view",
+          "reports.view",
+          "partner.view"
+        ]
+      },
+      {
+        "id": "partner",
+        "workspaceId": null,
+        "name": "Partner",
+        "description": "Read approved aggregate reports for explicitly granted campaigns or selected brands.",
+        "builtin": true,
+        "permissions": [
+          "workspace.view",
+          "campaign.view",
+          "brands.view",
+          "partner.view"
+        ]
+      },
+      {
+        "id": "analyst",
+        "workspaceId": null,
+        "name": "Report analyst",
+        "description": "Explore internal performance and export data. No configuration changes.",
+        "builtin": true,
+        "permissions": [
+          "workspace.view",
+          "campaign.view",
+          "brands.view",
+          "reports.view",
+          "reports.export"
+        ]
+      },
+      {
+        "id": "role-11",
+        "workspaceId": "rabbyt",
+        "name": "Demo role 7",
+        "description": "",
+        "builtin": false,
+        "permissions": [
+          "workspace.view",
+          "campaign.view",
+          "brands.view",
+          "reports.view"
+        ]
+      },
+      {
+        "id": "brand-manager",
+        "workspaceId": null,
+        "name": "Brand manager",
+        "description": "Manage reward stock and reporting within the brands assigned to you.",
+        "builtin": true,
+        "permissions": [
+          "workspace.view",
+          "campaign.view",
+          "brands.view",
+          "rewards.view",
+          "rewards.manage",
+          "vouchers.import",
+          "reports.view",
+          "reports.export",
+          "partner.view"
+        ]
+      },
+      {
+        "id": "brand-viewer",
+        "workspaceId": null,
+        "name": "Brand viewer",
+        "description": "Read your brands’ stock and internal analytics without making changes.",
+        "builtin": true,
+        "permissions": [
+          "workspace.view",
+          "campaign.view",
+          "brands.view",
+          "rewards.view",
+          "reports.view",
+          "partner.view"
+        ]
+      }
+    ],
+    "memberships": [
+      {
+        "id": "member-rabbyt-alex",
+        "userId": "demo-alex",
+        "workspaceId": "rabbyt",
+        "status": "active",
+        "grants": [
+          {
+            "roleId": "workspace-admin",
+            "scope": "workspace",
+            "campaignIds": []
+          }
+        ]
+      },
+      {
+        "id": "member-demo-sam",
+        "userId": "demo-sam",
+        "workspaceId": "rabbyt",
+        "status": "active",
+        "grants": [
+          {
+            "roleId": "ops",
+            "scope": "campaign",
+            "campaignIds": [
+              "mega-kombo-jimat",
+              "mixue"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "member-demo-maya",
+        "userId": "demo-maya",
+        "workspaceId": "rabbyt",
+        "status": "active",
+        "grants": [
+          {
+            "roleId": "campaign-owner",
+            "scope": "workspace",
+            "campaignIds": []
+          }
+        ]
+      },
+      {
+        "id": "member-demo-jules",
+        "userId": "demo-jules",
+        "workspaceId": "rabbyt",
+        "status": "active",
+        "grants": [
+          {
+            "roleId": "approver",
+            "scope": "workspace",
+            "campaignIds": []
+          }
+        ]
+      },
+      {
+        "id": "member-demo-taylor",
+        "userId": "demo-taylor",
+        "workspaceId": "rabbyt",
+        "status": "active",
+        "grants": [
+          {
+            "roleId": "partner",
+            "scope": "campaign",
+            "campaignIds": [
+              "mega-kombo-jimat"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "member-13",
+        "userId": "user-14",
+        "workspaceId": "rabbyt",
+        "status": "active",
+        "grants": [
+          {
+            "roleId": "role-11",
+            "scope": "campaign",
+            "campaignIds": [
+              "draft-2"
+            ]
+          },
+          {
+            "roleId": "ops",
+            "scope": "campaign",
+            "campaignIds": [
+              "mixue"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "member-36",
+        "userId": "user-37",
+        "workspaceId": "rabbyt",
+        "status": "active",
+        "grants": [
+          {
+            "roleId": "brand-manager",
+            "scope": "brand",
+            "campaignIds": [
+              "mega-kombo-jimat"
+            ],
+            "brandIds": [
+              "rh-demo-food"
+            ]
+          },
+          {
+            "roleId": "brand-viewer",
+            "scope": "brand",
+            "campaignIds": [
+              "mixue"
+            ],
+            "brandIds": [
+              "rh-demo-food"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "member-48",
+        "userId": "user-49",
+        "workspaceId": "rabbyt",
+        "status": "active",
+        "grants": [
+          {
+            "roleId": "partner",
+            "scope": "brand",
+            "campaignIds": [
+              "mega-kombo-jimat"
+            ],
+            "brandIds": [
+              "rh-demo-food"
+            ]
+          },
+          {
+            "roleId": "partner",
+            "scope": "brand",
+            "campaignIds": [
+              "draft-59"
+            ],
+            "brandIds": [
+              "rh-demo-drinks"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "member-68",
+        "userId": "user-69",
+        "workspaceId": "rabbyt",
+        "status": "active",
+        "grants": [
+          {
+            "roleId": "brand-viewer",
+            "scope": "brand",
+            "campaignIds": [
+              "draft-59"
+            ],
+            "brandIds": [
+              "brand-57"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "member-81",
+        "userId": "user-82",
+        "workspaceId": "rabbyt",
+        "status": "pending",
+        "grants": [
+          {
+            "roleId": "brand-viewer",
+            "scope": "brand",
+            "campaignIds": [
+              "draft-59"
+            ],
+            "brandIds": [
+              "brand-45"
+            ]
+          }
+        ]
+      }
+    ],
+    "audit": [],
+    "profiles": {
+      "rabbyt": {
+        "description": "Rabbyt Hole team review demo.",
+        "timezone": "MYT"
+      }
+    },
+    "approvedReports": {
+      "mega-kombo-jimat": {
+        "workspaceId": "rabbyt",
+        "campaignId": "mega-kombo-jimat",
+        "window": {
+          "start": "2026-11-22",
+          "end": "2026-11-22",
+          "zone": "MYT",
+          "mode": "interval"
+        },
+        "revision": 1,
+        "approvedBy": "demo-jules",
+        "payload": {
+          "client": "Rabbyt Hole",
+          "campaign": "Mega Kombo Jimat",
+          "market": "Malaysia",
+          "objective": "Result delivery investigation",
+          "approvedInterval": "2026-11-22 to 2026-11-22, inclusive · MYT (UTC+08:00)",
+          "timezone": "MYT",
+          "brand": "All recorded brands",
+          "metrics": {
+            "starts": 3,
+            "finished": 2,
+            "wins": 1,
+            "losses": 1,
+            "awarded": 1,
+            "averageScore": 259.5,
+            "averageDurationSeconds": 47,
+            "simulatedCta": 0
+          },
+          "caveats": [
+            "Synthetic demo aggregates only; not a verified production report.",
+            "A win is a game result; an award is recorded separately. Neither establishes platform credit or redemption.",
+            "Average score is per comparable game version. Missing values are unknown or not applicable.",
+            "Brand attribution uses the recorded play brand; sponsor totals are not added together."
+          ]
+        }
+      },
+      "mega-kombo-jimat::brand::rh-demo-food": {
+        "workspaceId": "rabbyt",
+        "campaignId": "mega-kombo-jimat",
+        "brandId": "rh-demo-food",
+        "window": {
+          "start": "2026-11-22",
+          "end": "2026-11-22",
+          "zone": "MYT",
+          "mode": "interval"
+        },
+        "revision": 1,
+        "approvedBy": "local-admin",
+        "payload": {
+          "client": "Rabbyt Hole",
+          "campaign": "Mega Kombo Jimat",
+          "market": "Malaysia",
+          "objective": "Result delivery investigation",
+          "approvedInterval": "2026-11-22 to 2026-11-22, inclusive · MYT (UTC+08:00)",
+          "timezone": "MYT",
+          "brand": "Demo Orchard",
+          "metrics": {
+            "starts": 1,
+            "finished": 1,
+            "wins": 1,
+            "losses": 0,
+            "awarded": 1,
+            "averageScore": 223,
+            "averageDurationSeconds": 43,
+            "simulatedCta": 0
+          },
+          "caveats": [
+            "Synthetic demo aggregates only; not a verified production report.",
+            "A win is a game result; an award is recorded separately. Neither establishes platform credit or redemption.",
+            "Average score is per comparable game version. Missing values are unknown or not applicable.",
+            "Brand attribution uses the recorded play brand; sponsor totals are not added together."
+          ]
+        }
+      }
+    }
+  },
+  "creationDrafts": {},
+  "editDrafts": {},
+  "appliedCampaignEdits": {},
+  "campaignReviews": {},
+  "rewardFulfillments": [
+    {
+      "id": "fulfillment-182",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "brandId": "rh-demo-food",
+      "rewardId": "reward-157",
+      "playId": "DEMO-LOCAL-181",
+      "status": "fulfilled",
+      "createdAt": "2026-11-22T12:00:00.000Z",
+      "updatedAt": "2026-11-22T22:52:24.954Z",
+      "events": [
+        {
+          "status": "queued",
+          "at": "2026-11-22T12:00:00.000Z",
+          "actorId": "local-admin",
+          "note": "Demo fulfilment action."
+        },
+        {
+          "status": "processing",
+          "at": "2026-11-22T22:51:15.186Z",
+          "actorId": "local-admin",
+          "note": "Demo fulfilment action."
+        },
+        {
+          "status": "failed",
+          "at": "2026-11-22T22:51:24.894Z",
+          "actorId": "local-admin",
+          "note": "Demo fulfilment action."
+        },
+        {
+          "status": "queued",
+          "at": "2026-11-22T22:52:13.786Z",
+          "actorId": "local-admin",
+          "note": "Demo fulfilment action."
+        },
+        {
+          "status": "processing",
+          "at": "2026-11-22T22:52:14.354Z",
+          "actorId": "local-admin",
+          "note": "Demo fulfilment action."
+        },
+        {
+          "status": "fulfilled",
+          "at": "2026-11-22T22:52:24.954Z",
+          "actorId": "local-admin",
+          "note": "Demo fulfilment action."
+        }
+      ]
+    },
+    {
+      "id": "fulfillment-190",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "brandId": "brand-57",
+      "rewardId": "reward-158",
+      "playId": "DEMO-LOCAL-189",
+      "status": "fulfilled",
+      "createdAt": "2026-11-22T12:00:00.000Z",
+      "updatedAt": "2026-11-22T12:00:00.000Z",
+      "events": [
+        {
+          "status": "fulfilled",
+          "at": "2026-11-22T12:00:00.000Z",
+          "actorId": "local-admin",
+          "note": "Demo fulfilment action."
+        }
+      ]
+    },
+    {
+      "id": "fulfillment-193",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "brandId": "rh-demo-food",
+      "rewardId": "reward-166",
+      "playId": "DEMO-LOCAL-192",
+      "status": "fulfilled",
+      "createdAt": "2026-11-22T12:00:00.000Z",
+      "updatedAt": "2026-11-22T12:00:00.000Z",
+      "events": [
+        {
+          "status": "fulfilled",
+          "at": "2026-11-22T12:00:00.000Z",
+          "actorId": "local-admin",
+          "note": "Demo fulfilment action."
+        }
+      ]
+    },
+    {
+      "id": "fulfillment-196",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "brandId": "brand-57",
+      "rewardId": "reward-162",
+      "playId": "DEMO-LOCAL-195",
+      "status": "processing",
+      "createdAt": "2026-11-22T12:00:00.000Z",
+      "updatedAt": "2026-11-22T22:53:11.704Z",
+      "events": [
+        {
+          "status": "queued",
+          "at": "2026-11-22T12:00:00.000Z",
+          "actorId": "local-admin",
+          "note": "Demo fulfilment action."
+        },
+        {
+          "status": "processing",
+          "at": "2026-11-22T22:53:11.704Z",
+          "actorId": "local-admin",
+          "note": "Demo fulfilment action."
+        }
+      ]
+    },
+    {
+      "awardId": "award-224",
+      "id": "fulfillment-225",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "brandId": "rh-demo-food",
+      "rewardId": "reward-208",
+      "playId": "DEMO-SESSION-223",
+      "status": "fulfilled",
+      "createdAt": "2026-11-22T12:00:30.000Z",
+      "updatedAt": "2026-11-22T12:00:30.000Z",
+      "events": [
+        {
+          "status": "fulfilled",
+          "at": "2026-11-22T12:00:30.000Z",
+          "actorId": "local-admin",
+          "note": "Demo fulfilment action."
+        }
+      ]
+    }
+  ],
+  "rewardCreationDrafts": {},
+  "rewardScoreTiers": [
+    {
+      "id": "tier-207",
+      "clientId": "rabbyt",
+      "campaignId": "draft-155",
+      "name": "Silver",
+      "scoreMin": 100,
+      "scoreMax": 199
+    }
+  ],
+  "playPlatform": {
+    "rules": {
+      "draft-155": {
+        "clientId": "rabbyt",
+        "campaignId": "draft-155",
+        "rewardMode": "score_tier",
+        "roundDurationMs": 60000,
+        "maxDurationMs": 60000,
+        "maxScore": 20000,
+        "maxScorePerSecond": null,
+        "winScore": 1,
+        "lives": null,
+        "awardPerPlayer": null,
+        "awardPerDay": null,
+        "awardTotal": null,
+        "grabEnabled": true,
+        "clientData": true,
+        "automaticTierPools": true,
+        "tryAgainReward": "TRY_AGAIN",
+        "tiers": [
+          {
+            "id": "tier-207",
+            "name": "Silver",
+            "scoreMin": 100,
+            "scoreMax": 199
+          }
+        ],
+        "bindings": [
+          {
+            "tierId": "tier-207",
+            "brandId": "rh-demo-food",
+            "rewardIds": [
+              "reward-208"
+            ]
+          }
+        ],
+        "missions": []
+      }
+    },
+    "players": [
+      {
+        "id": "player-222",
+        "clientId": "rabbyt",
+        "campaignId": "draft-155",
+        "externalId": "DEMO-PREVIEW-CLICK-1",
+        "key": "DEMO-PREVIEW-PLAYER-11",
+        "status": "active",
+        "createdAt": "2026-11-22T12:00:00.000Z"
+      },
+      {
+        "id": "player-228",
+        "clientId": "rabbyt",
+        "campaignId": "draft-155",
+        "externalId": "DEMO-PREVIEW-CLICK-2",
+        "key": "DEMO-PREVIEW-PLAYER-12",
+        "status": "active",
+        "createdAt": "2026-11-22T12:00:00.000Z"
+      }
+    ],
+    "sessions": [
+      {
+        "id": "DEMO-SESSION-223",
+        "clientId": "rabbyt",
+        "campaignId": "draft-155",
+        "gameId": "rabbyt-game-puzzle",
+        "gameVersion": "1.0",
+        "actorId": "local-admin",
+        "playerId": "player-222",
+        "clientRunId": "DEMO-PREVIEW-RUN-1",
+        "brandId": "rh-demo-food",
+        "startedAt": "2026-11-22T12:00:00.000Z",
+        "expiresAt": "2026-11-22T12:15:00.000Z",
+        "finishedAt": "2026-11-22T12:00:30.000Z",
+        "state": "finished",
+        "validation": "valid",
+        "rejectionReason": null,
+        "score": 150,
+        "durationMs": 20000,
+        "missionCompleted": null,
+        "missionId": null,
+        "endReason": null,
+        "stats": {},
+        "finishFingerprint": "{\"score\":150,\"durationMs\":20000,\"missionId\":null,\"missionCompleted\":false,\"stats\":{},\"endReason\":null,\"resolvedOutcome\":null}",
+        "rules": {
+          "clientId": "rabbyt",
+          "campaignId": "draft-155",
+          "rewardMode": "score_tier",
+          "roundDurationMs": 60000,
+          "maxDurationMs": 60000,
+          "maxScore": 20000,
+          "maxScorePerSecond": null,
+          "winScore": 1,
+          "lives": null,
+          "awardPerPlayer": null,
+          "awardPerDay": null,
+          "awardTotal": null,
+          "grabEnabled": true,
+          "clientData": true,
+          "automaticTierPools": true,
+          "tryAgainReward": "TRY_AGAIN",
+          "tiers": [
+            {
+              "id": "tier-207",
+              "name": "Silver",
+              "scoreMin": 100,
+              "scoreMax": 199
+            }
+          ],
+          "bindings": [
+            {
+              "tierId": "tier-207",
+              "brandId": "rh-demo-food",
+              "rewardIds": [
+                "reward-208"
+              ]
+            }
+          ],
+          "missions": []
+        },
+        "capabilities": {
+          "scoring": "points",
+          "scoreUnit": "points",
+          "maxScore": 20000,
+          "winCondition": "score",
+          "duration": true,
+          "pageVisits": true,
+          "brands": true,
+          "city": true,
+          "devices": true,
+          "cumulative": false,
+          "rewardModes": [
+            "codes",
+            "grab"
+          ]
+        },
+        "evidence": {
+          "start": null,
+          "finish": null
+        }
+      },
+      {
+        "id": "DEMO-SESSION-229",
+        "clientId": "rabbyt",
+        "campaignId": "draft-155",
+        "gameId": "rabbyt-game-puzzle",
+        "gameVersion": "1.0",
+        "actorId": "local-admin",
+        "playerId": "player-228",
+        "clientRunId": "DEMO-PREVIEW-RUN-2",
+        "brandId": "rh-demo-food",
+        "startedAt": "2026-11-22T12:00:00.000Z",
+        "expiresAt": "2026-11-22T12:15:00.000Z",
+        "finishedAt": null,
+        "state": "expired",
+        "validation": null,
+        "rejectionReason": null,
+        "score": null,
+        "durationMs": null,
+        "missionCompleted": null,
+        "missionId": null,
+        "endReason": null,
+        "stats": {},
+        "finishFingerprint": null,
+        "rules": {
+          "clientId": "rabbyt",
+          "campaignId": "draft-155",
+          "rewardMode": "score_tier",
+          "roundDurationMs": 60000,
+          "maxDurationMs": 60000,
+          "maxScore": 20000,
+          "maxScorePerSecond": null,
+          "winScore": 1,
+          "lives": null,
+          "awardPerPlayer": null,
+          "awardPerDay": null,
+          "awardTotal": null,
+          "grabEnabled": true,
+          "clientData": true,
+          "automaticTierPools": true,
+          "tryAgainReward": "TRY_AGAIN",
+          "tiers": [
+            {
+              "id": "tier-207",
+              "name": "Silver",
+              "scoreMin": 100,
+              "scoreMax": 199
+            }
+          ],
+          "bindings": [
+            {
+              "tierId": "tier-207",
+              "brandId": "rh-demo-food",
+              "rewardIds": [
+                "reward-208"
+              ]
+            }
+          ],
+          "missions": []
+        },
+        "capabilities": {
+          "scoring": "points",
+          "scoreUnit": "points",
+          "maxScore": 20000,
+          "winCondition": "score",
+          "duration": true,
+          "pageVisits": true,
+          "brands": true,
+          "city": true,
+          "devices": true,
+          "cumulative": false,
+          "rewardModes": [
+            "codes",
+            "grab"
+          ]
+        },
+        "evidence": {
+          "start": null,
+          "finish": null
+        }
+      }
+    ],
+    "awards": [
+      {
+        "id": "award-224",
+        "clientId": "rabbyt",
+        "campaignId": "draft-155",
+        "playId": "DEMO-SESSION-223",
+        "playerId": "player-222",
+        "at": "2026-11-22T12:00:30.000Z",
+        "source": "score_tier",
+        "status": "awarded",
+        "qualified": true,
+        "reason": null,
+        "tierId": "tier-207",
+        "tierName": "Silver",
+        "missionId": null,
+        "reward": {
+          "id": "reward-208",
+          "name": "Orchard Silver · RM5",
+          "brandId": "rh-demo-food",
+          "brand": "Demo Orchard",
+          "kind": "voucher",
+          "faceValue": 5,
+          "currency": "MYR",
+          "unitCost": null,
+          "fulfillment": "codes",
+          "grabRewardId": "",
+          "startsAt": "2026-11-22T01:00:00.000Z",
+          "expiresAt": "2026-12-31T15:59:00.000Z"
+        },
+        "voucherId": "voucher-209"
+      },
+      {
+        "id": "award-230",
+        "clientId": "rabbyt",
+        "campaignId": "draft-155",
+        "playId": "DEMO-SESSION-229",
+        "playerId": "player-228",
+        "at": "2026-11-22T12:15:00.000Z",
+        "source": "completion",
+        "status": "no_reward",
+        "qualified": false,
+        "reason": "expired",
+        "tierId": null,
+        "tierName": null,
+        "missionId": null,
+        "reward": null,
+        "voucherId": null
+      }
+    ],
+    "grabEvents": [
+      {
+        "id": "grab-event-226",
+        "clientId": "rabbyt",
+        "campaignId": "draft-155",
+        "playId": "DEMO-SESSION-223",
+        "playerId": "player-222",
+        "externalId": "DEMO-PREVIEW-CLICK-1",
+        "createdAt": "2026-11-22T12:00:30.000Z",
+        "dueAt": null,
+        "payload": {
+          "click_id": "DEMO-PREVIEW-CLICK-1",
+          "reward": "",
+          "score": 1
+        },
+        "status": "delivered",
+        "cycle": 2,
+        "attempts": [
+          {
+            "number": 1,
+            "cycle": 1,
+            "at": "2026-11-22T12:00:30.000Z",
+            "httpStatus": 429,
+            "error": null,
+            "retryAfterMs": 3000,
+            "uncertain": false,
+            "nextAttemptAt": "2026-11-22T12:00:33.000Z"
+          },
+          {
+            "number": 2,
+            "cycle": 1,
+            "at": "2026-11-22T12:00:33.000Z",
+            "httpStatus": 401,
+            "error": null,
+            "retryAfterMs": null,
+            "uncertain": false,
+            "nextAttemptAt": null
+          },
+          {
+            "number": 1,
+            "cycle": 2,
+            "at": "2026-11-22T12:00:33.000Z",
+            "httpStatus": 201,
+            "error": null,
+            "retryAfterMs": null,
+            "uncertain": false,
+            "nextAttemptAt": null
+          }
+        ],
+        "reconciliations": [
+          {
+            "at": "2026-11-22T12:00:33.000Z",
+            "actorId": "local-admin",
+            "action": "retry",
+            "reason": "Demo delivery reconciliation."
+          }
+        ]
+      },
+      {
+        "id": "grab-event-231",
+        "clientId": "rabbyt",
+        "campaignId": "draft-155",
+        "playId": "DEMO-SESSION-229",
+        "playerId": "player-228",
+        "externalId": "DEMO-PREVIEW-CLICK-2",
+        "createdAt": "2026-11-22T12:15:00.000Z",
+        "dueAt": "2026-11-22T12:15:00.000Z",
+        "payload": {
+          "click_id": "DEMO-PREVIEW-CLICK-2",
+          "reward": "TRY_AGAIN",
+          "score": 0
+        },
+        "status": "queued",
+        "cycle": 1,
+        "attempts": [],
+        "reconciliations": []
+      }
+    ]
+  }
+}

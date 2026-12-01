@@ -1,0 +1,66 @@
+import Link from "next/link";
+import type { Route } from "next";
+import { House, Layers } from "lucide-react";
+import type { CampaignHeaderVM, CampaignSectionKey } from "@/services/schemas";
+import { Badge } from "@/components/ui/badge";
+import { ButtonLink } from "@/components/ui/button";
+import { CampaignMoreMenu } from "./campaign-more-menu";
+import { SectionSwitcher } from "./section-switcher";
+
+/** Port of `campaignFrameHeader` (campaign-ui.ts), shared by every campaign section. */
+export function CampaignHeader({ header, section }: { header: CampaignHeaderVM; section: CampaignSectionKey }) {
+  return (
+    <>
+      <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-muted">
+        <Link href="/" className="text-link hover:underline">
+          Campaigns
+        </Link>
+        <span aria-hidden>/</span>
+        <span className="text-ink-2">{header.title}</span>
+      </nav>
+
+      <div className="mt-5 flex flex-wrap items-start justify-between gap-5">
+        <div className="min-w-0 max-w-3xl">
+          <div className="flex flex-wrap items-center gap-3 text-sm text-muted">
+            <Badge tone={header.badge.tone}>{header.badge.label}</Badge>
+            <span>{header.marketLine}</span>
+          </div>
+          <h1 className="mt-3 text-[32px] font-semibold leading-tight tracking-[-1px] text-ink">{header.title}</h1>
+          <p className="mt-2 text-[15px] text-ink-2">{header.objective}</p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          {header.editAction ? (
+            <ButtonLink variant="quiet" href={header.editAction.href as Route}>
+              {header.editAction.label}
+            </ButtonLink>
+          ) : null}
+          {header.reviewAction && section !== "review" ? (
+            <ButtonLink variant={header.reviewAction.emphasis ? "primary" : "quiet"} href={header.reviewAction.href as Route}>
+              {header.reviewAction.label}
+            </ButtonLink>
+          ) : null}
+          <CampaignMoreMenu header={header} />
+        </div>
+      </div>
+
+      <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-2">
+        <span className="inline-flex items-center gap-2">
+          <Layers className="size-4 text-muted" aria-hidden />
+          {header.gameLine.name} <b className="font-semibold">v{header.gameLine.version}</b>
+        </span>
+        <span className="inline-flex items-center gap-2">
+          <House className="size-4 text-muted" aria-hidden />
+          {header.accessLabel}
+        </span>
+      </div>
+
+      {header.archived ? (
+        <div className="mt-5 rounded-xl border border-line bg-lilac-2 px-4 py-3 text-sm text-ink-2">
+          This campaign is archived. Its setup, access and recorded activity are retained.
+        </div>
+      ) : null}
+
+      <SectionSwitcher sections={header.sections} current={section} />
+    </>
+  );
+}
